@@ -86,6 +86,10 @@
       background-color: rgba(255, 255, 255, 0.14) !important;
       border-color: rgba(255, 255, 255, 0.35) !important;
     }
+    header .ifma-header-logo {
+      background-color: #ffffff !important;
+      border: 1px solid #ffffff !important;
+    }
     header .bg-white:hover, header .bg-slate-100:hover {
       background-color: rgba(255, 255, 255, 0.25) !important;
     }
@@ -430,8 +434,8 @@
         <rect x="36" y="106" width="28" height="25" rx="3" fill="#2F9E41"/>
       </svg>
     </div>
-    <h1 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight text-center">SIGAD: Sistema Integrado de Gestão de Aulas e Docência</h1>
-    <p class="text-[11px] uppercase tracking-wider text-slate-500 dark:text-zinc-400 mt-0.5 mb-3">IFMA • Campus Zé Doca</p>
+    <h1 class="text-xl sm:text-2xl font-bold text-slate-900 dark:text-white tracking-tight text-center">SIGAD: Sistema Integrado de Gestão de Aulas e Docência</h1>
+    <p class="text-xs sm:text-sm uppercase tracking-wider text-slate-500 dark:text-zinc-400 mt-1 mb-3">IFMA Campus Zé Doca</p>
 
     <!-- Animação do mamute andando sobre a barra de carregamento -->
     <div class="w-80 sm:w-96">
@@ -553,7 +557,7 @@
           <i data-lucide="menu" class="w-4 h-4"></i>
         </button>
         <!-- Logo IFMA + Nome na barra superior (visível na página inicial e para todos) -->
-        <div class="w-8 h-8 p-1 flex items-center justify-center bg-white border border-white/40 shrink-0">
+        <div id="headerLogoBox" class="ifma-header-logo w-8 h-8 p-1 flex items-center justify-center shrink-0">
           <svg viewBox="0 0 100 132" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="IFMA">
             <circle cx="15" cy="15" r="14" fill="#CD191E"/>
             <rect x="36" y="1" width="28" height="28" rx="3" fill="#2F9E41"/>
@@ -568,10 +572,10 @@
           </svg>
         </div>
         <div class="truncate">
-          <h1 class="text-sm font-bold text-slate-900 dark:text-white leading-tight truncate">
+          <h1 id="headerBrandTitle" class="text-sm font-bold text-slate-900 dark:text-white leading-tight truncate">
             SIGAD
           </h1>
-          <p class="text-[10px] text-white/90 uppercase tracking-wider leading-tight truncate">
+          <p id="headerBrandSubtitle" class="text-[10px] text-white/90 uppercase tracking-wider leading-tight truncate">
             Campus Zé Doca
           </p>
         </div>
@@ -1373,7 +1377,7 @@
       <form id="formLogin" onsubmit="submitAdminLogin(event)" class="space-y-3">
         <div>
           <label class="block text-xs font-semibold mb-1">E-mail do Administrador</label>
-          <input id="loginEmail" type="email" required value="admin@admin.com.br" placeholder="admin@admin.com.br" class="w-full px-3 py-2 text-sm border-2 border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900" />
+          <input id="loginEmail" type="email" required placeholder="seu-email@dominio.com.br" class="w-full px-3 py-2 text-sm border-2 border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900" />
         </div>
         <div>
           <label class="block text-xs font-semibold mb-1">Senha</label>
@@ -1903,8 +1907,22 @@
       const adminActions = document.getElementById('adminScheduleActions');
       const menuDadosRoot = document.getElementById('menuDados')?.closest('[data-dropdown-root]');
       const newSemBtn = document.querySelector('button[onclick="openNewSemesterModal()"]');
+      const headerLogoBox = document.getElementById('headerLogoBox');
+      const headerBrandTitle = document.getElementById('headerBrandTitle');
+      const headerBrandSubtitle = document.getElementById('headerBrandSubtitle');
 
       if (sidebar) sidebar.classList.toggle('hidden', !isAdmin);
+      if (headerLogoBox) headerLogoBox.classList.toggle('hidden', isAdmin);
+      if (headerBrandTitle) {
+        headerBrandTitle.textContent = isAdmin
+          ? 'Sistema Integrado de Gestão de Aulas e Docência'
+          : 'SIGAD';
+      }
+      if (headerBrandSubtitle) {
+        headerBrandSubtitle.textContent = isAdmin
+          ? 'Versão 1.0'
+          : 'Campus Zé Doca';
+      }
       if (loginBtn) loginBtn.classList.toggle('hidden', isAdmin);
       if (logoutBtn) {
         logoutBtn.classList.toggle('hidden', !isAdmin);
@@ -1931,7 +1949,6 @@
       if (err) err.classList.add('hidden');
       const form = document.getElementById('formLogin');
       if (form) form.reset();
-      document.getElementById('loginEmail').value = 'admin@admin.com.br';
       openModal('modalLogin');
     }
 
@@ -1949,11 +1966,7 @@
         if (!window.__sigadCloud || !window.__sigadCloud.signInAdmin) {
           throw new Error('Firebase Auth ainda está inicializando. Tente novamente.');
         }
-        const user = await window.__sigadCloud.signInAdmin(email, password);
-        if (user?.email?.toLowerCase() !== 'admin@admin.com.br') {
-          if (window.__sigadCloud.signOutAdmin) await window.__sigadCloud.signOutAdmin();
-          throw new Error('Apenas o administrador raiz (admin@admin.com.br) pode editar o sistema.');
-        }
+        await window.__sigadCloud.signInAdmin(email, password);
         isAdmin = true;
         sessionStorage.setItem('sigad_is_admin', 'true');
         closeModal('modalLogin');
