@@ -1380,7 +1380,7 @@
       <form id="formLogin" onsubmit="submitAdminLogin(event)" class="space-y-3">
         <div>
           <label class="block text-xs font-semibold mb-1">E-mail do Administrador</label>
-          <input id="loginEmail" type="email" required placeholder="admin@ifma.edu.br" class="w-full px-3 py-2 text-sm border-2 border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900" />
+          <input id="loginEmail" type="email" required placeholder="admin@admin.com.br" class="w-full px-3 py-2 text-sm border-2 border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900" />
         </div>
         <div>
           <label class="block text-xs font-semibold mb-1">Senha</label>
@@ -1393,7 +1393,7 @@
         </div>
       </form>
       <p id="loginLocalHint" class="mt-3 pt-2 border-t border-slate-200 dark:border-slate-700 text-[10px] text-slate-500 dark:text-slate-400">
-        Modo local de teste: <strong>admin@sigad.com</strong> / <strong>admin123</strong>
+        Modo local de teste: <strong>admin@admin.com.br</strong> / <strong>admin123</strong>
       </p>
     </div>
   </div>
@@ -1997,10 +1997,14 @@
 
       try {
         if (window.__sigadCloud && window.__sigadCloud.enabled && window.__sigadCloud.signInAdmin) {
-          await window.__sigadCloud.signInAdmin(email, password);
+          const user = await window.__sigadCloud.signInAdmin(email, password);
+          if (user?.email?.toLowerCase() !== 'admin@admin.com.br') {
+            if (window.__sigadCloud.signOutAdmin) await window.__sigadCloud.signOutAdmin();
+            throw new Error('Apenas o administrador raiz (admin@admin.com.br) pode editar o sistema.');
+          }
         } else {
           // Fallback local para teste antes de configurar o Firebase
-          if (email !== 'admin@sigad.com' || password !== 'admin123') {
+          if (email.toLowerCase() !== 'admin@admin.com.br' || password !== 'admin123') {
             throw new Error('E-mail ou senha inválidos.');
           }
         }
@@ -2013,9 +2017,16 @@
         showToast('Bem-vindo! Modo Administrador ativado.', 'success');
       } catch (err) {
         if (errEl) {
-          errEl.textContent = err?.code?.includes('auth/')
-            ? 'E-mail ou senha incorretos no Firebase.'
-            : (err?.message || 'Falha ao autenticar.');
+          const code = err?.code || '';
+          const msgMap = {
+            'auth/invalid-credential': 'E-mail ou senha incorretos no Firebase (verifique em Authentication > Users).',
+            'auth/wrong-password': 'Senha incorreta para este e-mail no Firebase.',
+            'auth/user-not-found': 'Usuário não encontrado em Authentication > Users no Firebase.',
+            'auth/operation-not-allowed': 'Método "E-mail/senha" está desativado no Firebase Console.',
+            'auth/unauthorized-domain': 'Domínio não autorizado em Authentication > Settings > Authorized domains.',
+            'auth/too-many-requests': 'Muitas tentativas. Aguarde alguns minutos e tente novamente.'
+          };
+          errEl.textContent = msgMap[code] || (code ? `Erro Firebase (${code}): verifique seu login.` : (err?.message || 'Falha ao autenticar.'));
           errEl.classList.remove('hidden');
         }
       } finally {
