@@ -162,13 +162,11 @@
       color: #ffffff !important;
       padding: 18px !important;
     }
-    #dashboardKpis > div:nth-child(1) { background-color: #008299 !important; } /* Teal Metro */
-    #dashboardKpis > div:nth-child(2) { background-color: #5133ab !important; } /* Roxo Metro */
-    #dashboardKpis > div:nth-child(3) { background-color: #008a00 !important; } /* Verde Metro */
-    #dashboardKpis > div:nth-child(4) { background-color: #d24726 !important; } /* Laranja Metro */
-    #dashboardKpis > div * {
-      color: #ffffff !important;
-    }
+    #dashboardKpis > div:nth-child(1) { background-color: #008299 !important; }
+    #dashboardKpis > div:nth-child(2) { background-color: #5133ab !important; }
+    #dashboardKpis > div:nth-child(3) { background-color: #008a00 !important; }
+    #dashboardKpis > div:nth-child(4) { background-color: #d24726 !important; }
+    #dashboardKpis > div * { color: #ffffff !important; }
     #dashboardKpis > div .bg-ifma-greenSoft,
     #dashboardKpis > div .bg-slate-100,
     #dashboardKpis > div .bg-emerald-50 {
@@ -190,16 +188,12 @@
       outline: 2px solid #1d1d1d;
       outline-offset: -2px;
     }
-    .dark #dashboardStatsGrid > div:hover {
-      outline-color: #ffffff;
-    }
-    #dashboardStatsGrid > div:nth-child(1) { background-color: #0078d7 !important; } /* Azul Metro */
-    #dashboardStatsGrid > div:nth-child(2) { background-color: #8c0095 !important; } /* Magenta Metro */
-    #dashboardStatsGrid > div:nth-child(3) { background-color: #008299 !important; } /* Ciano Metro */
-    #dashboardStatsGrid > div:nth-child(4) { background-color: #008a00 !important; } /* Verde Metro */
-    #dashboardStatsGrid > div * {
-      color: #ffffff !important;
-    }
+    .dark #dashboardStatsGrid > div:hover { outline-color: #ffffff; }
+    #dashboardStatsGrid > div:nth-child(1) { background-color: #0078d7 !important; }
+    #dashboardStatsGrid > div:nth-child(2) { background-color: #8c0095 !important; }
+    #dashboardStatsGrid > div:nth-child(3) { background-color: #008299 !important; }
+    #dashboardStatsGrid > div:nth-child(4) { background-color: #008a00 !important; }
+    #dashboardStatsGrid > div * { color: #ffffff !important; }
     #dashboardStatsGrid > div .text-xl {
       font-size: 28px !important;
       font-weight: 300 !important;
@@ -223,12 +217,8 @@
     .dark #dashboardModalidadeStats > div > div:last-child {
       background-color: #2d2d2d !important;
     }
-    #dashboardTurnoStats > div > div:last-child > div {
-      background-color: #0078d7 !important;
-    }
-    #dashboardModalidadeStats > div > div:last-child > div {
-      background-color: #008a00 !important;
-    }
+    #dashboardTurnoStats > div > div:last-child > div { background-color: #0078d7 !important; }
+    #dashboardModalidadeStats > div > div:last-child > div { background-color: #008a00 !important; }
 
     /* Títulos de seção e tipografia fina estilo Windows 8 */
     main h2 {
@@ -237,15 +227,9 @@
       letter-spacing: -0.02em;
       color: #1d1d1d;
     }
-    .dark main h2 {
-      color: #ffffff;
-    }
-    main h3 {
-      font-weight: 600 !important;
-    }
+    .dark main h2 { color: #ffffff; }
+    main h3 { font-weight: 600 !important; }
 
-    /* Cartões de Cursos e Docentes com faixa lateral estilo Metro Tile */
-    #cursosGrid > div,
     /* Cartões de Cursos e Docentes com borda uniforme estilo Metro Tile */
     #cursosGrid > div,
     #docentesGrid > div {
@@ -253,17 +237,11 @@
       transition: border-color 0.12s ease, background-color 0.12s ease;
     }
     #cursosGrid > div:hover,
-    #docentesGrid > div:hover {
-      border-color: #005a9e !important;
-    }
+    #docentesGrid > div:hover { border-color: #005a9e !important; }
     .dark #cursosGrid > div,
-    .dark #docentesGrid > div {
-      border: 2px solid #0078d7 !important;
-    }
+    .dark #docentesGrid > div { border: 2px solid #0078d7 !important; }
     .dark #cursosGrid > div:hover,
-    .dark #docentesGrid > div:hover {
-      border-color: #4aa3ff !important;
-    }
+    .dark #docentesGrid > div:hover { border-color: #4aa3ff !important; }
     #cursosGrid > div:nth-child(4n+2),
     #docentesGrid > div:nth-child(4n+2) { border-color: #008299 !important; }
     #cursosGrid > div:nth-child(4n+3),
@@ -316,45 +294,23 @@
       background-color: #e6e6e6;
       border-bottom: 2px solid #0078d7;
     }
-    table thead tr.bg-ifma-green {
-      background-color: #0078d7 !important;
-    }
+    table thead tr.bg-ifma-green { background-color: #0078d7 !important; }
     #scheduleContainer > div > div:first-child {
       background-color: #0078d7 !important;
       letter-spacing: 0.08em;
     }
-    #dashboardAlertsList > div {
-      border: 2px solid #d24726 !important;
-    }
-    table thead tr.bg-ifma-green {
-      background-color: #0078d7 !important;
-    }
+    #dashboardAlertsList > div { border: 2px solid #d24726 !important; }
 
     /* Barra de rolagem reta estilo Windows 8 */
-    ::-webkit-scrollbar {
-      width: 10px;
-      height: 10px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #e5e5e5;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: #999999;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: #666666;
-    }
-    .dark ::-webkit-scrollbar-track {
-      background: #1f1f1f;
-    }
-    .dark ::-webkit-scrollbar-thumb {
-      background: #555555;
-    }
+    ::-webkit-scrollbar { width: 10px; height: 10px; }
+    ::-webkit-scrollbar-track { background: #e5e5e5; }
+    ::-webkit-scrollbar-thumb { background: #999999; }
+    ::-webkit-scrollbar-thumb:hover { background: #666666; }
+    .dark ::-webkit-scrollbar-track { background: #1f1f1f; }
+    .dark ::-webkit-scrollbar-thumb { background: #555555; }
 
     /* Affordance claro para células clicáveis da grade */
-    .schedule-cell {
-      transition: background-color 0.1s ease, outline 0.1s ease;
-    }
+    .schedule-cell { transition: background-color 0.1s ease, outline 0.1s ease; }
     .schedule-cell:hover {
       background-color: #e5f3ff !important;
       outline: 2px solid #0078d7;
@@ -370,30 +326,14 @@
       from { opacity: 0; transform: translateX(8px); }
       to { opacity: 1; transform: translateX(0); }
     }
-    .animate-fadeIn {
-      animation: fadeIn 0.18s ease-out;
-    }
+    .animate-fadeIn { animation: fadeIn 0.18s ease-out; }
 
     /* Modo escuro Metro */
-    .dark body {
-      background-color: #111111 !important;
-      color: #f3f3f3 !important;
-    }
-    .dark main .bg-white {
-      background-color: #1f1f1f !important;
-      border: 2px solid #333333 !important;
-    }
-    .dark .bg-slate-50,
-    .dark .dark\:bg-slate-900 {
-      background-color: #181818 !important;
-    }
-    .dark .dark\:bg-slate-800 {
-      background-color: #1f1f1f !important;
-    }
-    .dark table thead tr {
-      background-color: #252525 !important;
-      border-bottom-color: #0078d7 !important;
-    }
+    .dark body { background-color: #111111 !important; color: #f3f3f3 !important; }
+    .dark main .bg-white { background-color: #1f1f1f !important; border: 2px solid #333333 !important; }
+    .dark .bg-slate-50, .dark .dark\:bg-slate-900 { background-color: #181818 !important; }
+    .dark .dark\:bg-slate-800 { background-color: #1f1f1f !important; }
+    .dark table thead tr { background-color: #252525 !important; border-bottom-color: #0078d7 !important; }
 
     /* Sidebar recolhível */
     .sidebar-collapsed { width: 68px !important; }
@@ -416,9 +356,7 @@
     }
 
     /* Tela de carregamento */
-    #splashScreen {
-      transition: opacity 0.35s ease, visibility 0.35s ease;
-    }
+    #splashScreen { transition: opacity 0.35s ease, visibility 0.35s ease; }
     #splashScreen.hidden-splash {
       opacity: 0;
       visibility: hidden;
@@ -516,7 +454,7 @@
     <div class="p-3 border-t border-slate-200 dark:border-zinc-800 text-[11px] text-slate-500 dark:text-zinc-500">
       <div class="nav-label flex items-center justify-between">
         <span>Semestre <strong id="badgeSemester" class="text-slate-700 dark:text-zinc-300">2027.1</strong></span>
-        <span id="autoSaveStatus" class="text-[10px]">Salvo</span>
+        <span id="autoSaveStatus" class="text-[10px]">Conectando...</span>
       </div>
     </div>
   </aside>
@@ -557,7 +495,7 @@
           </button>
           <div id="menuDados" class="dropdown-panel absolute right-0 mt-1.5 w-48 bg-white dark:bg-zinc-950 border border-slate-200 dark:border-zinc-800 rounded-md shadow-lg py-1 z-50 text-xs">
             <button onclick="saveData(true); closeAllDropdowns()" class="w-full text-left px-3 py-2 hover:bg-slate-100 dark:hover:bg-zinc-900 flex items-center gap-2">
-              <i data-lucide="save" class="w-3.5 h-3.5 text-slate-500"></i> Salvar localmente
+              <i data-lucide="cloud-upload" class="w-3.5 h-3.5 text-slate-500"></i> Salvar no Firebase
             </button>
             <button onclick="exportBackupJSON(); closeAllDropdowns()" class="w-full text-left px-3 py-2 hover:bg-slate-100 dark:hover:bg-zinc-900 flex items-center gap-2">
               <i data-lucide="download" class="w-3.5 h-3.5 text-slate-500"></i> Exportar backup JSON
@@ -567,8 +505,8 @@
               <input type="file" id="importJsonInput" accept=".json" class="hidden" onchange="importBackupJSON(event); closeAllDropdowns()" />
             </label>
             <div class="my-1 border-t border-slate-100 dark:border-zinc-800"></div>
-            <button onclick="confirmResetDemoData(); closeAllDropdowns()" class="w-full text-left px-3 py-2 hover:bg-red-50 dark:hover:bg-red-950/40 text-ifma-red dark:text-red-400 flex items-center gap-2">
-              <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i> Restaurar dados 2027.1
+            <button onclick="confirmClearAllData(); closeAllDropdowns()" class="w-full text-left px-3 py-2 hover:bg-red-50 dark:hover:bg-red-950/40 text-ifma-red dark:text-red-400 flex items-center gap-2">
+              <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i> Zerar todos os dados
             </button>
           </div>
         </div>
@@ -701,231 +639,237 @@
           </div>
         </div>
 
-      <div id="docentesGrid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4"></div>
-    </section>
+        <div id="docentesGrid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4"></div>
+      </section>
 
-    <!-- ABA 3: DISCIPLINAS & OFERTA -->
-    <section id="tab-disciplinas" class="tab-content hidden animate-fadeIn space-y-4">
-      <div class="flex flex-wrap items-center justify-between gap-3">
-        <div>
-          <h2 class="text-lg font-bold text-slate-800 dark:text-white">Disciplinas & Oferta Semestral</h2>
-          <p class="text-xs text-slate-500 dark:text-slate-400">Cadastre as disciplinas ofertadas no semestre, vincule ao docente e controle as aulas alocadas.</p>
-        </div>
-        <button onclick="openDisciplinaModal()" class="flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-ifma-green hover:bg-ifma-greenLight text-white text-xs sm:text-sm font-semibold transition shadow-sm">
-          <i data-lucide="plus-circle" class="w-4 h-4"></i> Nova Disciplina
-        </button>
-      </div>
-
-      <!-- Filtros -->
-      <div class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-3 flex flex-wrap gap-3 items-center shadow-sm">
-        <input id="filterDiscSearch" type="text" placeholder="Buscar disciplina..." oninput="renderDisciplinas()" class="flex-1 min-w-[180px] px-3 py-1.5 text-xs sm:text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-ifma-greenLight" />
-        <select id="filterDiscCurso" onchange="renderDisciplinas()" class="px-3 py-1.5 text-xs sm:text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 focus:outline-none"></select>
-        <select id="filterDiscTurma" onchange="renderDisciplinas()" class="px-3 py-1.5 text-xs sm:text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 focus:outline-none"></select>
-        <select id="filterDiscTurno" onchange="renderDisciplinas()" class="px-3 py-1.5 text-xs sm:text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 focus:outline-none">
-          <option value="">Todos os turnos</option>
-          <option value="Matutino">Matutino</option>
-          <option value="Vespertino">Vespertino</option>
-          <option value="Noturno">Noturno</option>
-        </select>
-        <select id="filterDiscDocente" onchange="renderDisciplinas()" class="px-3 py-1.5 text-xs sm:text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 focus:outline-none"></select>
-      </div>
-
-      <!-- Tabela de Disciplinas -->
-      <div class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl shadow-sm overflow-hidden">
-        <div class="overflow-x-auto">
-          <table class="w-full text-left border-collapse text-xs sm:text-sm">
-            <thead>
-              <tr class="bg-slate-100 dark:bg-slate-700/70 text-slate-600 dark:text-slate-200 border-b border-slate-200 dark:border-slate-700">
-                <th class="py-3 px-4 font-semibold">Disciplina</th>
-                <th class="py-3 px-4 font-semibold">Turma</th>
-                <th class="py-3 px-4 font-semibold">Turno</th>
-                <th class="py-3 px-4 font-semibold">Docente</th>
-                <th class="py-3 px-4 font-semibold">Sala Pref.</th>
-                <th class="py-3 px-4 font-semibold text-center">Alocadas / Total</th>
-                <th class="py-3 px-4 font-semibold text-right">Ações</th>
-              </tr>
-      <!-- ABA 4: GRADE DE HORÁRIOS -->
-    <section id="tab-horarios" class="tab-content hidden animate-fadeIn space-y-4">
-      <div id="publicBanner" class="hidden bg-[#0078d7] text-white px-4 py-2.5 text-xs flex flex-wrap items-center justify-between gap-2">
-        <div class="flex items-center gap-2">
-          <i data-lucide="eye" class="w-4 h-4 shrink-0"></i>
-          <span><strong>Visualização Pública</strong> | Consulte os horários das turmas e docentes (somente leitura).</span>
-        </div>
-        <button onclick="openLoginModal()" class="px-2.5 py-1 bg-white/20 hover:bg-white/30 text-white font-semibold transition">Entrar como Administrador</button>
-      </div>
-      <div class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
-        <div class="flex flex-wrap items-center gap-2">
-          <!-- Modo de Visualização -->
-          <div class="inline-flex rounded-lg bg-slate-100 dark:bg-slate-700 p-1">
-            <button id="viewModeTurmaBtn" onclick="setScheduleViewMode('turma')" class="px-3 py-1.5 rounded-md text-xs font-semibold bg-white dark:bg-slate-800 text-ifma-green dark:text-green-400 shadow-sm">Por Turma</button>
-            <button id="viewModeDocenteBtn" onclick="setScheduleViewMode('docente')" class="px-3 py-1.5 rounded-md text-xs font-semibold text-slate-600 dark:text-slate-300">Por Docente</button>
-            <button id="viewModeTodosBtn" onclick="setScheduleViewMode('todos')" class="px-3 py-1.5 rounded-md text-xs font-semibold text-slate-600 dark:text-slate-300">Todos</button>
+      <!-- ABA 3: DISCIPLINAS & OFERTA -->
+      <section id="tab-disciplinas" class="tab-content hidden animate-fadeIn space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-lg font-bold text-slate-800 dark:text-white">Disciplinas & Oferta Semestral</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Cadastre as disciplinas ofertadas no semestre, vincule ao docente e controle as aulas alocadas.</p>
           </div>
-
-          <select id="scheduleTargetSelect" onchange="renderGrade()" class="px-3 py-1.5 text-xs sm:text-sm font-semibold rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-ifma-greenLight"></select>
-
-          <select id="scheduleTurnoFilter" onchange="renderGrade()" class="px-3 py-1.5 text-xs sm:text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 focus:outline-none">
-            <option value="auto">Automático (turno do curso)</option>
-            <option value="diurno">Matutino + Vespertino</option>
-            <option value="Matutino">Apenas Matutino</option>
-            <option value="Vespertino">Apenas Vespertino</option>
-            <option value="Noturno">Apenas Noturno</option>
-            <option value="todos">Todos os turnos</option>
-          </select>
-        </div>
-
-        <div id="adminScheduleActions" class="flex flex-wrap items-center gap-2">
-          <button onclick="openAutoGenerateModal('turma')" class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-ifma-green hover:bg-ifma-greenLight text-white text-xs font-bold transition shadow-sm">
-            Gerar Grade
-          </button>
-          <button id="clearScheduleBtn" onclick="confirmClearTurmaSchedule()" class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-red-300 dark:border-red-700 text-ifma-red dark:text-red-400 hover:bg-red-50 dark:hover:bg-red-900/20 text-xs font-semibold transition">
-            <i data-lucide="trash-2" class="w-3.5 h-3.5"></i> <span id="clearScheduleBtnLabel">Limpar Turma</span>
+          <button onclick="openDisciplinaModal()" class="flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-ifma-green hover:bg-ifma-greenLight text-white text-xs sm:text-sm font-semibold transition shadow-sm">
+            <i data-lucide="plus-circle" class="w-4 h-4"></i> Nova Disciplina
           </button>
         </div>
-      </div>
 
-      <!-- Legenda Rápida -->
-      <div class="flex flex-wrap items-center gap-4 text-[11px] sm:text-xs text-slate-600 dark:text-slate-300 px-1">
-        <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-ifma-greenSoft border border-green-400 inline-block"></span> Alocação regular</span>
-        <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-amber-100 border border-amber-400 inline-block"></span> Aviso (fora da disponibilidade ou acima do limite)</span>
-        <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-red-100 border border-red-500 inline-block"></span> Conflito (choque de horário / interstício)</span>
-        <span class="text-slate-400">Clique em qualquer célula para alocar ou alterar.</span>
-      </div>
-
-      <!-- Container da Grade -->
-      <div id="scheduleContainer" class="space-y-6"></div>
-    </section>
-
-    <!-- ABA 5: MAPEAMENTO DE SALAS -->
-    <section id="tab-salas" class="tab-content hidden animate-fadeIn space-y-4">
-      <div class="flex flex-wrap items-center justify-between gap-3">
-        <div>
-          <h2 class="text-lg font-bold text-slate-800 dark:text-white">Mapeamento de Salas e Laboratórios</h2>
-          <p class="text-xs text-slate-500 dark:text-slate-400">Visualização de ocupação por sala/laboratório e turno para evitar choques de espaço físico.</p>
-        </div>
-        <div class="flex flex-wrap items-center gap-2">
-          <select id="roomMapTurno" onchange="renderSalas()" class="px-3 py-1.5 text-xs sm:text-sm font-semibold rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 focus:outline-none">
+        <!-- Filtros -->
+        <div class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-3 flex flex-wrap gap-3 items-center shadow-sm">
+          <input id="filterDiscSearch" type="text" placeholder="Buscar disciplina..." oninput="renderDisciplinas()" class="flex-1 min-w-[180px] px-3 py-1.5 text-xs sm:text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-ifma-greenLight" />
+          <select id="filterDiscCurso" onchange="renderDisciplinas()" class="px-3 py-1.5 text-xs sm:text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 focus:outline-none"></select>
+          <select id="filterDiscTurma" onchange="renderDisciplinas()" class="px-3 py-1.5 text-xs sm:text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 focus:outline-none"></select>
+          <select id="filterDiscTurno" onchange="renderDisciplinas()" class="px-3 py-1.5 text-xs sm:text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 focus:outline-none">
+            <option value="">Todos os turnos</option>
             <option value="Matutino">Matutino</option>
             <option value="Vespertino">Vespertino</option>
             <option value="Noturno">Noturno</option>
           </select>
-          <button onclick="openSalaModal()" class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-ifma-green hover:bg-ifma-greenLight text-white text-xs sm:text-sm font-semibold transition shadow-sm">
-            <i data-lucide="plus-circle" class="w-4 h-4"></i> Nova Sala
-          </button>
+          <select id="filterDiscDocente" onchange="renderDisciplinas()" class="px-3 py-1.5 text-xs sm:text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 focus:outline-none"></select>
         </div>
-      </div>
 
-      <div class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl shadow-sm overflow-hidden">
-        <div class="overflow-x-auto">
-          <table class="w-full text-left border-collapse text-xs">
-            <thead>
-              <tr class="bg-ifma-green text-white">
-                <th class="py-3 px-3 font-semibold min-w-[180px]">Sala / Laboratório</th>
-                <th class="py-3 px-3 font-semibold text-center">Segunda</th>
-                <th class="py-3 px-3 font-semibold text-center">Terça</th>
-                <th class="py-3 px-3 font-semibold text-center">Quarta</th>
-                <th class="py-3 px-3 font-semibold text-center">Quinta</th>
-                <th class="py-3 px-3 font-semibold text-center">Sexta</th>
-              </tr>
-            </thead>
-            <tbody id="salasTableBody" class="divide-y divide-slate-200 dark:divide-slate-700"></tbody>
-          </table>
+        <!-- Tabela de Disciplinas -->
+        <div class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl shadow-sm overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr class="bg-slate-100 dark:bg-slate-700/70 text-slate-600 dark:text-slate-200 border-b border-slate-200 dark:border-slate-700">
+                  <th class="py-3 px-4 font-semibold">Disciplina</th>
+                  <th class="py-3 px-4 font-semibold">Turma</th>
+                  <th class="py-3 px-4 font-semibold">Turno</th>
+                  <th class="py-3 px-4 font-semibold">Docente</th>
+                  <th class="py-3 px-4 font-semibold">Sala Pref.</th>
+                  <th class="py-3 px-4 font-semibold text-center">Alocadas / Total</th>
+                  <th class="py-3 px-4 font-semibold text-right">Ações</th>
+                </tr>
+              </thead>
+              <tbody id="disciplinasTableBody" class="divide-y divide-slate-200 dark:divide-slate-700"></tbody>
+            </table>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- ABA 6: REGRAS EBTT -->
-    <section id="tab-ebtt" class="tab-content hidden animate-fadeIn space-y-5">
-      <div class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5 shadow-sm">
-        <h2 class="text-base sm:text-lg font-bold text-slate-800 dark:text-white mb-1 flex items-center gap-2">
-          <i data-lucide="settings-2" class="w-5 h-5 text-ifma-green dark:text-green-400"></i>
-          Parâmetros da Carreira EBTT (Lei nº 12.772/2012)
-        </h2>
-        <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">Configure os limites institucionais usados na auditoria automática da grade.</p>
+      <!-- ABA 4: GRADE DE HORÁRIOS -->
+      <section id="tab-horarios" class="tab-content hidden animate-fadeIn space-y-4">
+        <div id="publicBanner" class="hidden bg-[#0078d7] text-white px-4 py-2.5 text-xs flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <i data-lucide="eye" class="w-4 h-4 shrink-0"></i>
+            <span><strong>Visualização Pública</strong> | Consulte os horários das turmas e docentes (somente leitura).</span>
+          </div>
+          <button onclick="openLoginModal()" class="px-2.5 py-1 bg-white/20 hover:bg-white/30 text-white font-semibold transition">Entrar como Administrador</button>
+        </div>
+        <div class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-4 shadow-sm flex flex-wrap items-center justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-2">
+            <div class="inline-flex rounded-lg bg-slate-100 dark:bg-slate-700 p-1">
+              <button id="viewModeTurmaBtn" onclick="setScheduleViewMode('turma')" class="px-3 py-1.5 rounded-md text-xs font-semibold bg-white dark:bg-slate-800 text-ifma-green dark:text-green-400 shadow-sm">Por Turma</button>
+              <button id="viewModeDocenteBtn" onclick="setScheduleViewMode('docente')" class="px-3 py-1.5 rounded-md text-xs font-semibold text-slate-600 dark:text-slate-300">Por Docente</button>
+              <button id="viewModeTodosBtn" onclick="setScheduleViewMode('todos')" class="px-3 py-1.5 rounded-md text-xs font-semibold text-slate-600 dark:text-slate-300">Todos</button>
+            </div>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          <div>
-            <label class="block text-xs font-semibold mb-1">Máx. horas em sala / semana</label>
-            <input id="ebttMaxHoras" type="number" min="4" max="40" class="w-full px-3 py-2 text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900" />
-            <p class="text-[11px] text-slate-400 mt-1">Padrão EBTT: 20h relógio (~24 aulas de 50min)</p>
-          </div>
-          <div>
-            <label class="block text-xs font-semibold mb-1">Mín. horas em sala / semana</label>
-            <input id="ebttMinHoras" type="number" min="0" max="20" class="w-full px-3 py-2 text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900" />
-            <p class="text-[11px] text-slate-400 mt-1">Referência para docentes sem redução de cargo</p>
-          </div>
-          <div>
-            <label class="block text-xs font-semibold mb-1">Máx. horários / dia (padrão)</label>
-            <input id="ebttMaxDia" type="number" min="2" max="12" class="w-full px-3 py-2 text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900" />
-          </div>
-          <div>
-            <label class="block text-xs font-semibold mb-1">Duração da aula (minutos)</label>
-            <input id="ebttDuracaoAula" type="number" min="30" max="60" class="w-full px-3 py-2 text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900" />
-          </div>
-          <div>
-            <label class="block text-xs font-semibold mb-1">Base de cálculo exibida</label>
-            <select id="ebttModoCalculo" class="w-full px-3 py-2 text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900">
-              <option value="relogio">Hora-relógio (60 min)</option>
-              <option value="aula">Hora-aula (50 min)</option>
+            <select id="scheduleTargetSelect" onchange="renderGrade()" class="px-3 py-1.5 text-xs sm:text-sm font-semibold rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-ifma-greenLight"></select>
+
+            <select id="scheduleTurnoFilter" onchange="renderGrade()" class="px-3 py-1.5 text-xs sm:text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900 focus:outline-none">
+              <option value="auto">Automático (turno do curso)</option>
+              <option value="diurno">Matutino + Vespertino</option>
+              <option value="Matutino">Apenas Matutino</option>
+              <option value="Vespertino">Apenas Vespertino</option>
+              <option value="Noturno">Apenas Noturno</option>
+              <option value="todos">Todos os turnos</option>
             </select>
           </div>
-          <div class="flex items-end pb-1">
-            <label class="flex items-center gap-2 text-xs font-semibold cursor-pointer">
-              <input id="ebttCheckIntersticio" type="checkbox" class="w-4 h-4 accent-ifma-green" />
-              Verificar interstício mínimo (11h)
-            </label>
+
+          <div id="adminScheduleActions" class="flex flex-wrap items-center gap-2">
+            <button onclick="openAutoGenerateModal('turma')" class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-ifma-green hover:bg-ifma-greenLight text-white text-xs font-bold transition shadow-sm">
+              Gerar Grade
+            </button>
+            <button id="clearScheduleBtn" onclick="confirmClearTurmaSchedule()" class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-red-300 dark:border-red-700 text-ifma-red dark:text-red-400 hover:bg-red-50 dark:hover:bg-red-900/20 text-xs font-semibold transition">
+              <i data-lucide="trash-2" class="w-3.5 h-3.5"></i> <span id="clearScheduleBtnLabel">Limpar Turma</span>
+            </button>
           </div>
         </div>
 
-        <div class="mt-4 flex justify-end">
-          <button onclick="saveEbttConfig()" class="flex items-center gap-1.5 px-4 py-2 rounded-lg bg-ifma-green hover:bg-ifma-greenLight text-white text-xs font-bold transition shadow-sm">
-            <i data-lucide="save" class="w-4 h-4"></i> Salvar Parâmetros EBTT
-          </button>
+        <!-- Legenda Rápida -->
+        <div class="flex flex-wrap items-center gap-4 text-[11px] sm:text-xs text-slate-600 dark:text-slate-300 px-1">
+          <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-ifma-greenSoft border border-green-400 inline-block"></span> Alocação regular</span>
+          <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-amber-100 border border-amber-400 inline-block"></span> Aviso (fora da disponibilidade ou acima do limite)</span>
+          <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-red-100 border border-red-500 inline-block"></span> Conflito (choque de horário / interstício)</span>
+          <span class="text-slate-400">Clique em qualquer célula para alocar ou alterar.</span>
+        </div>
+
+        <!-- Container da Grade -->
+        <div id="scheduleContainer" class="space-y-6"></div>
+      </section>
+
+      <!-- ABA 5: MAPEAMENTO DE SALAS -->
+      <section id="tab-salas" class="tab-content hidden animate-fadeIn space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-lg font-bold text-slate-800 dark:text-white">Mapeamento de Salas e Laboratórios</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Visualização de ocupação por sala/laboratório e turno para evitar choques de espaço físico.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <select id="roomMapTurno" onchange="renderSalas()" class="px-3 py-1.5 text-xs sm:text-sm font-semibold rounded-lg border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 focus:outline-none">
+              <option value="Matutino">Matutino</option>
+              <option value="Vespertino">Vespertino</option>
+              <option value="Noturno">Noturno</option>
+            </select>
+            <button onclick="openSalaModal()" class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-ifma-green hover:bg-ifma-greenLight text-white text-xs sm:text-sm font-semibold transition shadow-sm">
+              <i data-lucide="plus-circle" class="w-4 h-4"></i> Nova Sala
+            </button>
+          </div>
+        </div>
+
+        <div class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl shadow-sm overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-xs">
+              <thead>
+                <tr class="bg-ifma-green text-white">
+                  <th class="py-3 px-3 font-semibold min-w-[180px]">Sala / Laboratório</th>
+                  <th class="py-3 px-3 font-semibold text-center">Segunda</th>
+                  <th class="py-3 px-3 font-semibold text-center">Terça</th>
+                  <th class="py-3 px-3 font-semibold text-center">Quarta</th>
+                  <th class="py-3 px-3 font-semibold text-center">Quinta</th>
+                  <th class="py-3 px-3 font-semibold text-center">Sexta</th>
+                </tr>
+              </thead>
+              <tbody id="salasTableBody" class="divide-y divide-slate-200 dark:divide-slate-700"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABA 6: REGRAS EBTT -->
+      <section id="tab-ebtt" class="tab-content hidden animate-fadeIn space-y-5">
+        <div class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl p-5 shadow-sm">
+          <h2 class="text-base sm:text-lg font-bold text-slate-800 dark:text-white mb-1 flex items-center gap-2">
+            <i data-lucide="settings-2" class="w-5 h-5 text-ifma-green dark:text-green-400"></i>
+            Parâmetros da Carreira EBTT (Lei nº 12.772/2012)
+          </h2>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">Configure os limites institucionais usados na auditoria automática da grade.</p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div>
+              <label class="block text-xs font-semibold mb-1">Máx. horas em sala / semana</label>
+              <input id="ebttMaxHoras" type="number" min="4" max="40" class="w-full px-3 py-2 text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900" />
+              <p class="text-[11px] text-slate-400 mt-1">Padrão EBTT: 20h relógio (~24 aulas de 50min)</p>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold mb-1">Mín. horas em sala / semana</label>
+              <input id="ebttMinHoras" type="number" min="0" max="20" class="w-full px-3 py-2 text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900" />
+              <p class="text-[11px] text-slate-400 mt-1">Referência para docentes sem redução de cargo</p>
+            </div>
+            <div>
+              <label class="block text-xs font-semibold mb-1">Máx. horários / dia (padrão)</label>
+              <input id="ebttMaxDia" type="number" min="2" max="12" class="w-full px-3 py-2 text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold mb-1">Duração da aula (minutos)</label>
+              <input id="ebttDuracaoAula" type="number" min="30" max="60" class="w-full px-3 py-2 text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold mb-1">Base de cálculo exibida</label>
+              <select id="ebttModoCalculo" class="w-full px-3 py-2 text-sm rounded-lg border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900">
+                <option value="relogio">Hora-relógio (60 min)</option>
+                <option value="aula">Hora-aula (50 min)</option>
+              </select>
+            </div>
+            <div class="flex items-end pb-1">
+              <label class="flex items-center gap-2 text-xs font-semibold cursor-pointer">
+                <input id="ebttCheckIntersticio" type="checkbox" class="w-4 h-4 accent-ifma-green" />
+                Verificar interstício mínimo (11h)
+              </label>
+            </div>
+          </div>
+
+          <div class="mt-4 flex justify-end">
+            <button onclick="saveEbttConfig()" class="flex items-center gap-1.5 px-4 py-2 rounded-lg bg-ifma-green hover:bg-ifma-greenLight text-white text-xs font-bold transition shadow-sm">
+              <i data-lucide="save" class="w-4 h-4"></i> Salvar Parâmetros EBTT
+            </button>
+          </div>
+        </div>
+
+        <!-- Tabela de Auditoria EBTT -->
+        <div class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl shadow-sm overflow-hidden">
+          <div class="px-5 py-3 border-b border-slate-200 dark:border-slate-700">
+            <h3 class="text-sm font-bold text-slate-800 dark:text-white">Auditoria Individual por Docente</h3>
+          </div>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr class="bg-slate-100 dark:bg-slate-700/70 text-slate-600 dark:text-slate-200 border-b border-slate-200 dark:border-slate-700">
+                  <th class="py-3 px-4 font-semibold">Docente</th>
+                  <th class="py-3 px-4 font-semibold">Regime</th>
+                  <th class="py-3 px-4 font-semibold text-center">Aulas (50m)</th>
+                  <th class="py-3 px-4 font-semibold text-center">Carga Semanal</th>
+                  <th class="py-3 px-4 font-semibold text-center">Máx. no Dia</th>
+                  <th class="py-3 px-4 font-semibold text-center">Interstício</th>
+                  <th class="py-3 px-4 font-semibold text-center">Status</th>
+                </tr>
+              </thead>
+              <tbody id="ebttAuditBody" class="divide-y divide-slate-200 dark:divide-slate-700"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="mt-auto border-t border-slate-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 px-4 sm:px-6 py-4">
+      <div class="max-w-[1440px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-slate-500 dark:text-zinc-400">
+        <div class="flex items-center gap-1.5">
+          <span>Desenvolvido por</span>
+          <a href="https://maamute.com.br/" target="_blank" rel="noopener noreferrer" class="font-bold text-ifma-green dark:text-green-400 hover:underline underline-offset-2 transition">
+            Grupo MAAMUTE
+          </a>
+        </div>
+        <div class="flex items-center gap-3">
+          <span>© Copyright 2026, Todos os Direitos Reservados.</span>
+          <a href="https://maamute.com.br/" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1 px-2 py-0.5 rounded bg-slate-100 dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 text-[10px] font-medium hover:border-ifma-green hover:text-ifma-green dark:hover:text-green-400 transition">
+            maamute.com.br
+          </a>
         </div>
       </div>
-
-      <!-- Tabela de Auditoria EBTT -->
-      <div class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl shadow-sm overflow-hidden">
-        <div class="px-5 py-3 border-b border-slate-200 dark:border-slate-700">
-          <h3 class="text-sm font-bold text-slate-800 dark:text-white">Auditoria Individual por Docente</h3>
-        </div>
-        <div class="overflow-x-auto">
-          <table class="w-full text-left border-collapse text-xs sm:text-sm">
-            <thead>
-              <tr class="bg-slate-100 dark:bg-slate-700/70 text-slate-600 dark:text-slate-200 border-b border-slate-200 dark:border-slate-700">
-                <th class="py-3 px-4 font-semibold">Docente</th>
-                <th class="py-3 px-4 font-semibold">Regime</th>
-                <th class="py-3 px-4 font-semibold text-center">Aulas (50m)</th>
-                <th class="py-3 px-4 font-semibold text-center">Carga Semanal</th>
-                <th class="py-3 px-4 font-semibold text-center">Máx. no Dia</th>
-                <th class="py-3 px-4 font-semibold text-center">Interstício</th>
-                <th class="py-3 px-4 font-semibold text-center">Status</th>
-              </tr>
-            </thead>
-            <tbody id="ebttAuditBody" class="divide-y divide-slate-200 dark:divide-slate-700"></tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="mt-auto border-t border-slate-200 dark:border-zinc-800 bg-white dark:bg-zinc-950 px-4 sm:px-6 py-4">
-    <div class="max-w-[1440px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-[11px] text-slate-500 dark:text-zinc-400">
-      <div class="flex items-center gap-1.5">
-        <span>Desenvolvido por</span>
-        <a href="https://maamute.com.br/" target="_blank" rel="noopener noreferrer" class="font-bold text-ifma-green dark:text-green-400 hover:underline underline-offset-2 transition">
-          Grupo MAAMUTE
-        </a>
-      </div>
-      <div class="flex items-center gap-3">
-        <span>© Copyright 2026, Todos os Direitos Reservados.</span>
-        <a href="https://maamute.com.br/" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1 px-2 py-0.5 rounded bg-slate-100 dark:bg-zinc-900 border border-slate-200 dark:border-zinc-800 text-[10px] font-medium hover:border-ifma-green hover:text-ifma-green dark:hover:text-green-400 transition">
-          maamute.com.br
-        </a>
-      </div>
-    </div>
-  </footer>
+    </footer>
   </div>
 
   <!-- MODAL: CURSO -->
@@ -1131,40 +1075,6 @@
     </div>
   </div>
 
-  <!-- MODAL: DISCIPLINAS DO CURSO -->
-  <div id="modalCursoDisciplinas" class="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
-    <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-xl border border-slate-200 dark:border-slate-700 w-full max-w-3xl max-h-[88vh] flex flex-col p-6">
-      <div class="flex items-center justify-between mb-4">
-        <div>
-          <h3 id="modalCursoDiscTitle" class="text-base sm:text-lg font-bold">Disciplinas do Curso</h3>
-          <p id="modalCursoDiscSubtitle" class="text-xs text-slate-500 dark:text-slate-400"></p>
-        </div>
-        <button onclick="closeModal('modalCursoDisciplinas')" class="p-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
-      </div>
-      <div class="flex-1 overflow-y-auto border border-slate-200 dark:border-slate-700 rounded-xl">
-        <table class="w-full text-left border-collapse text-xs">
-          <thead>
-            <tr class="bg-slate-100 dark:bg-slate-700/70 text-slate-600 dark:text-slate-200 border-b border-slate-200 dark:border-slate-700">
-              <th class="py-2.5 px-3 font-semibold">Disciplina</th>
-              <th class="py-2.5 px-3 font-semibold">Turma</th>
-              <th class="py-2.5 px-3 font-semibold">Turno(s)</th>
-              <th class="py-2.5 px-3 font-semibold">Docente</th>
-              <th class="py-2.5 px-3 font-semibold text-center">Aulas/Sem</th>
-              <th class="py-2.5 px-3 font-semibold text-right">Ações</th>
-            </tr>
-          </thead>
-          <tbody id="modalCursoDiscBody" class="divide-y divide-slate-200 dark:divide-slate-700"></tbody>
-        </table>
-      </div>
-      <div class="flex justify-between items-center mt-4 pt-3 border-t border-slate-200 dark:border-slate-700">
-        <button id="modalCursoDiscAddBtn" type="button" class="flex items-center gap-1.5 px-3.5 py-2 text-xs font-semibold rounded-lg bg-ifma-green hover:bg-ifma-greenLight text-white">
-          <i data-lucide="plus-circle" class="w-4 h-4"></i> Nova Disciplina neste Curso
-        </button>
-        <button onclick="closeModal('modalCursoDisciplinas')" class="px-4 py-2 text-xs font-semibold rounded-lg border border-slate-300 dark:border-slate-600">Fechar</button>
-      </div>
-    </div>
-  </div>
-
   <!-- MODAL: SELECIONAR CÉLULA DA GRADE -->
   <div id="modalCell" class="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
     <div class="bg-white dark:bg-slate-800 rounded-2xl shadow-xl border border-slate-200 dark:border-slate-700 w-full max-w-md p-5">
@@ -1230,9 +1140,7 @@
         </div>
         <button onclick="closeModal('modalAutoGenerate')" class="p-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
       </div>
-
       <div class="space-y-4 text-xs">
-        <!-- Escopo -->
         <div class="p-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/40">
           <p class="font-bold mb-2 text-slate-700 dark:text-slate-200">Escopo da Geração</p>
           <div class="space-y-2">
@@ -1246,8 +1154,6 @@
             </label>
           </div>
         </div>
-
-        <!-- Estratégia -->
         <div class="p-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/40">
           <p class="font-bold mb-2 text-slate-700 dark:text-slate-200">Estratégia de Alocação</p>
           <div class="space-y-2">
@@ -1265,8 +1171,6 @@
             </label>
           </div>
         </div>
-
-        <!-- Preferências -->
         <div class="p-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/40 space-y-2.5 max-h-60 overflow-y-auto pr-1">
           <p class="font-bold text-slate-700 dark:text-slate-200">Preferências Pedagógicas</p>
           <label class="flex items-start gap-2 cursor-pointer">
@@ -1320,12 +1224,9 @@
           </label>
         </div>
       </div>
-
       <div class="flex justify-end gap-2 mt-5 pt-3 border-t border-slate-200 dark:border-slate-700">
         <button onclick="closeModal('modalAutoGenerate')" class="px-4 py-2 text-xs font-semibold rounded-lg border border-slate-300 dark:border-slate-600">Cancelar</button>
-        <button onclick="runAutoGenerateSchedule()" class="px-4 py-2 text-xs font-bold rounded-lg bg-ifma-green hover:bg-ifma-greenLight text-white shadow-sm flex items-center gap-1.5">
-          Executar Geração
-        </button>
+        <button onclick="runAutoGenerateSchedule()" class="px-4 py-2 text-xs font-bold rounded-lg bg-ifma-green hover:bg-ifma-greenLight text-white shadow-sm flex items-center gap-1.5">Executar Geração</button>
       </div>
     </div>
   </div>
@@ -1340,18 +1241,11 @@
         </h3>
         <button onclick="closeModal('modalAutoGenReport')" class="p-1 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-700"><i data-lucide="x" class="w-5 h-5"></i></button>
       </div>
-
-      <!-- KPIs do Relatório -->
       <div id="autoGenReportSummary" class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-4"></div>
-
-      <!-- Lista de Conflitos / Não alocadas -->
       <div class="flex-1 overflow-y-auto pr-1">
-        <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">
-          Aulas Não Alocadas / Pendências
-        </h4>
+        <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">Aulas Não Alocadas / Pendências</h4>
         <div id="autoGenReportUnallocated" class="space-y-2"></div>
       </div>
-
       <div class="flex justify-end gap-2 mt-4 pt-3 border-t border-slate-200 dark:border-slate-700">
         <button onclick="closeModal('modalAutoGenReport'); switchTab('horarios');" class="px-4 py-2 text-xs font-semibold rounded-lg border border-slate-300 dark:border-slate-600">Ver Grade de Horários</button>
         <button onclick="closeModal('modalAutoGenReport')" class="px-4 py-2 text-xs font-bold rounded-lg bg-ifma-green hover:bg-ifma-greenLight text-white">Concluir</button>
@@ -1380,7 +1274,7 @@
       <form id="formLogin" onsubmit="submitAdminLogin(event)" class="space-y-3">
         <div>
           <label class="block text-xs font-semibold mb-1">E-mail do Administrador</label>
-          <input id="loginEmail" type="email" required placeholder="admin@admin.com.br" class="w-full px-3 py-2 text-sm border-2 border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900" />
+          <input id="loginEmail" type="email" required value="admin@admin.com.br" placeholder="admin@admin.com.br" class="w-full px-3 py-2 text-sm border-2 border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-900" />
         </div>
         <div>
           <label class="block text-xs font-semibold mb-1">Senha</label>
@@ -1392,9 +1286,6 @@
           <button type="submit" id="loginSubmitBtn" class="px-4 py-2 text-xs font-bold bg-[#0078d7] hover:bg-[#005a9e] text-white transition">Entrar</button>
         </div>
       </form>
-      <p id="loginLocalHint" class="mt-3 pt-2 border-t border-slate-200 dark:border-slate-700 text-[10px] text-slate-500 dark:text-slate-400">
-        Modo local de teste: <strong>admin@admin.com.br</strong> / <strong>admin123</strong>
-      </p>
     </div>
   </div>
 
@@ -1417,16 +1308,12 @@
     </div>
   </div>
 
-  <!-- Firebase SDK (Cloud Sync) -->
+  <!-- Firebase SDK (100% Firestore, sem login anônimo) -->
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
     import { getAuth, signInWithEmailAndPassword, signOut } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
     import { getFirestore, doc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
-    // =========================================================================
-    // COLE AQUI AS CREDENCIAIS DO SEU PROJETO FIREBASE
-    // (Console do Firebase > Configurações do projeto > Seus aplicativos > Web)
-    // =========================================================================
     const defaultFirebaseConfig = {
       apiKey: "AIzaSyCBvlG4_umRgrrq5IN145Vp2ZA03JoMbIQ",
       authDomain: "sigad-zdc.firebaseapp.com",
@@ -1442,8 +1329,6 @@
       ? JSON.parse(__firebase_config)
       : defaultFirebaseConfig;
 
-    const isConfigured = firebaseConfig && firebaseConfig.apiKey && !firebaseConfig.apiKey.includes('COLE_SUA_API_KEY');
-
     window.__sigadCloud = {
       enabled: false,
       ready: false,
@@ -1453,11 +1338,6 @@
     };
 
     async function initCloudSync() {
-      if (!isConfigured) {
-        console.info('SIGAD: Firebase não configurado ainda. Usando modo local.');
-        return;
-      }
-
       try {
         const app = initializeApp(firebaseConfig);
         const auth = getAuth(app);
@@ -1467,7 +1347,10 @@
 
         window.__sigadCloud.enabled = true;
         window.__sigadCloud.save = async (dataObj) => {
-          if (!auth.currentUser) return false;
+          if (!auth.currentUser) {
+            if (typeof showToast === 'function') showToast('Faça login como administrador para salvar no Firebase.', 'error');
+            return false;
+          }
           try {
             ignoreNextSnapshot = true;
             await setDoc(stateRef, {
@@ -1499,7 +1382,6 @@
           await signOut(auth);
         };
 
-        // Sem login anônimo: leitura pública em tempo real diretamente do Firestore
         window.__sigadCloud.ready = true;
 
         onSnapshot(
@@ -1509,12 +1391,13 @@
               ignoreNextSnapshot = false;
               return;
             }
+            const st = document.getElementById('autoSaveStatus');
+            if (st) st.textContent = 'Nuvem ativa';
             if (snap.exists()) {
               const raw = snap.data()?.payload;
               if (raw && typeof window.applyRemoteState === 'function') {
                 try {
-                  const remoteState = JSON.parse(raw);
-                  window.applyRemoteState(remoteState);
+                  window.applyRemoteState(JSON.parse(raw));
                 } catch (e) {
                   console.warn('Erro ao aplicar estado remoto:', e);
                 }
@@ -1522,20 +1405,13 @@
             }
           },
           (error) => {
-            if (error?.code === 'permission-denied') {
-              console.warn('SIGAD: Leitura pública bloqueada pelas regras do Firestore. Publique "allow read: if true;" em Firestore Database > Rules.');
-              const st = document.getElementById('autoSaveStatus');
-              if (st) st.textContent = 'Modo local';
-            } else {
-              console.error('Erro na sincronização em tempo real do Firebase:', error);
-            }
+            const st = document.getElementById('autoSaveStatus');
+            if (st) st.textContent = 'Erro na nuvem';
+            console.warn('SIGAD Firestore:', error?.code || error);
           }
         );
-
-        const st = document.getElementById('autoSaveStatus');
-        if (st) st.textContent = 'Nuvem ativa';
       } catch (err) {
-        console.warn('SIGAD: Falha ao iniciar Firebase, mantendo modo local.', err);
+        console.warn('SIGAD: Falha ao iniciar Firebase.', err);
       }
     }
 
@@ -1544,9 +1420,8 @@
 
   <script>
     // =========================================================================
-    // CONSTANTES E ESTADO GLOBAL
+    // CONSTANTES E ESTADO GLOBAL (100% ZERADO — SEM DADOS DE EXEMPLO)
     // =========================================================================
-    const STORAGE_KEY = 'sigad_ifma_zd_state_v1';
     const DIAS = ['Seg', 'Ter', 'Qua', 'Qui', 'Sex', 'Sab'];
     const DIA_LABELS = { Seg: 'Segunda', Ter: 'Terça', Qua: 'Quarta', Qui: 'Quinta', Sex: 'Sexta', Sab: 'Sábado' };
     const TURNOS = ['Matutino', 'Vespertino', 'Noturno'];
@@ -1579,59 +1454,6 @@
       ]
     };
 
-    const REAL_DOCENTES = [
-      ['Adrianne', 'Ciências', ['Qua', 'Qui'], ['Vespertino', 'Noturno']],
-      ['Adriano', 'Humanas', ['Seg', 'Ter', 'Qua'], ['Matutino', 'Vespertino', 'Noturno']],
-      ['Ana Caroline', 'Química', ['Qua', 'Sex'], ['Matutino', 'Vespertino', 'Noturno']],
-      ['Andréa', 'Artes', ['Seg', 'Ter'], ['Matutino', 'Vespertino', 'Noturno']],
-      ['Antônio', 'Geral', ['Ter', 'Qua', 'Qui'], ['Matutino', 'Vespertino', 'Noturno']],
-      ['Cecília', 'Filosofia', ['Seg', 'Ter', 'Qua'], ['Matutino', 'Vespertino', 'Noturno']],
-      ['Claudionor', 'Alimentos', ['Qua', 'Sex'], ['Vespertino', 'Noturno']],
-      ['Cássio', 'Geral', ['Seg', 'Ter', 'Qua'], ['Noturno']],
-      ['Daiane', 'Línguas', ['Seg'], ['Matutino', 'Vespertino', 'Noturno']],
-      ['Diego', 'Informática', ['Qui', 'Sex'], ['Vespertino', 'Noturno']],
-      ['Eliemy', 'Geral', ['Qua', 'Sex'], ['Vespertino', 'Noturno']],
-      ['Elienai', 'Matemática', ['Ter', 'Qua', 'Qui'], ['Matutino', 'Vespertino', 'Noturno']],
-      ['Elizabeth', 'Geral', ['Qui', 'Sex'], ['Matutino', 'Vespertino', 'Noturno']],
-      ['Elzimar', 'Geral', ['Qui', 'Sex'], ['Vespertino', 'Noturno']],
-      ['Felipe', 'Química', ['Seg', 'Ter'], ['Matutino', 'Vespertino', 'Noturno']],
-      ['Felipe Rosal', 'Geral', ['Seg', 'Ter', 'Sex'], ['Noturno']],
-      ['Fernanda', 'Educação Física', ['Qua', 'Qui', 'Sex'], ['Matutino', 'Vespertino', 'Noturno']],
-      ['Fernandes', 'Física', ['Qui', 'Sex'], ['Vespertino', 'Noturno']],
-      ['Fábio', 'Geral', ['Seg', 'Qua'], ['Vespertino']],
-      ['Isabella', 'Geral', ['Qua', 'Qui'], ['Vespertino', 'Noturno']],
-      ['Jane', 'Geral', ['Seg', 'Ter', 'Qua'], ['Vespertino', 'Noturno']],
-      ['Johnson', 'Geral', ['Seg', 'Ter', 'Qua'], ['Noturno']],
-      ['Josenilde', 'Língua Portuguesa', ['Seg', 'Ter', 'Sex'], ['Matutino', 'Vespertino', 'Noturno']],
-      ['Katrícia', 'Química', ['Seg', 'Ter'], ['Matutino', 'Vespertino', 'Noturno']],
-      ['Lavynia', 'Geral', ['Seg', 'Ter'], ['Noturno']],
-      ['Laíse', 'Química', ['Seg', 'Ter'], ['Matutino', 'Vespertino']],
-      ['Lisandra', 'Geral', ['Qui', 'Sex'], ['Noturno']],
-      ['Luana', 'Geral', ['Seg', 'Ter'], ['Matutino', 'Vespertino']],
-      ['Luzilene', 'Química', ['Qua', 'Qui'], ['Matutino', 'Vespertino']],
-      ['Lívia', 'Geral', ['Ter', 'Qua'], ['Noturno']],
-      ['Marcos Luz', 'Geral', ['Seg', 'Ter'], ['Noturno']],
-      ['Marcos Vinícius', 'Geral', ['Seg', 'Qui', 'Sex'], ['Noturno']],
-      ['Maykon', 'Geografia', ['Ter', 'Qua'], ['Matutino', 'Vespertino']],
-      ['Michele', 'Geral', ['Seg', 'Ter'], ['Noturno']],
-      ['Márcio Arthur', 'Geral', ['Qui', 'Sex'], ['Noturno']],
-      ['Nathanaell', 'Física', ['Qui', 'Sex'], ['Matutino', 'Vespertino', 'Noturno']],
-      ['Nunes', 'Geral', ['Ter'], ['Vespertino', 'Noturno']],
-      ['Pedro', 'Geral', ['Ter', 'Qua', 'Qui'], ['Matutino', 'Vespertino', 'Noturno']],
-      ['Renata', 'Geral', ['Ter', 'Qua'], ['Vespertino', 'Noturno']],
-      ['Roberto', 'Geral', ['Qua', 'Qui', 'Sex'], ['Noturno']],
-      ['Rodrigo Fialho', 'Geral', ['Qua', 'Qui', 'Sex'], ['Matutino', 'Vespertino', 'Noturno']],
-      ['Samuel', 'Geral', ['Ter', 'Qua'], ['Noturno']],
-      ['Sanoelle', 'Química', ['Qua', 'Qui', 'Sex'], ['Vespertino', 'Noturno']],
-      ['Taffarel', 'Geral', ['Qui'], ['Matutino', 'Vespertino']],
-      ['Tamires', 'Biologia', ['Qui', 'Sex'], ['Matutino', 'Vespertino', 'Noturno']],
-      ['Tauan', 'Sociologia', ['Seg', 'Qui'], ['Matutino', 'Vespertino', 'Noturno']],
-      ['Thayse', 'Geral', ['Seg', 'Ter'], ['Noturno']],
-      ['Thiago', 'Geral', ['Ter'], ['Vespertino']],
-      ['Valter', 'Geral', ['Qua', 'Sex'], ['Noturno']],
-      ['Weline', 'Geral', ['Qui'], ['Matutino']]
-    ];
-
     function buildDisp(activeDays, activeTurnos) {
       const disp = {};
       TURNOS.forEach(t => {
@@ -1643,62 +1465,12 @@
       return disp;
     }
 
-    function createDefaultState() {
-      const docentes = REAL_DOCENTES.map((r, i) => ({
-        id: 'd_' + (i + 1),
-        nome: r[0],
-        area: r[1],
-        regime: 'DE',
-        cargo: '',
-        maxHoras: 20,
-        maxDia: 8,
-        disp: buildDisp(r[2], r[3])
-      }));
-
-      const findDoc = name => docentes.find(d => d.nome === name)?.id || docentes[0].id;
-
-      const cursos = [
-        { id: 'c_tq', nome: 'Técnico em Química', sigla: 'TQ', modalidade: 'Integrado', turno: 'Integral' },
-        { id: 'c_bio', nome: 'Técnico em Biocombustíveis', sigla: 'BIO', modalidade: 'Integrado', turno: 'Vespertino' },
-        { id: 'c_ds', nome: 'Técnico em Desenvolvimento de Sistemas', sigla: 'DS', modalidade: 'Integrado', turno: 'Vespertino' },
-        { id: 'c_inf', nome: 'Técnico em Informática', sigla: 'INF Sub', modalidade: 'Subsequente', turno: 'Noturno' },
-        { id: 'c_pan', nome: 'Técnico em Panificação', sigla: 'PAN', modalidade: 'PROEJA', turno: 'Noturno' },
-        { id: 'c_lq', nome: 'Licenciatura em Química', sigla: 'LQ', modalidade: 'Graduação', turno: 'Noturno' },
-        { id: 'c_lm', nome: 'Licenciatura em Matemática', sigla: 'LM', modalidade: 'Graduação', turno: 'Noturno' },
-        { id: 'c_tal', nome: 'Tecnologia em Alimentos', sigla: 'TAL', modalidade: 'Graduação', turno: 'Noturno' }
-      ];
-
-      const salas = [
-        'SALA 02', 'SALA 03', 'SALA 04', 'SALA 05', 'SALA 06', 'SALA 07',
-        'SALA 09', 'SALA 10', 'SALA 11', 'SALA 12',
-        'LAB. QUÍMICA', 'LAB. INFORMÁTICA I', 'LAB. INFORMÁTICA II', 'LAB. ALIMENTOS'
-      ];
-
-      const disciplinas = [
-        { id: 'disc_1', nome: 'Espanhol I', sigla: 'ESP I', turma: '1º TQ A - Matutino', turno: 'Matutino', docenteId: findDoc('Daiane'), aulas: 2, sala: 'SALA 04', curso: 'Técnico em Química' },
-        { id: 'disc_2', nome: 'Arte I', sigla: 'ART I', turma: '1º TQ A - Matutino', turno: 'Matutino', docenteId: findDoc('Andréa'), aulas: 2, sala: 'SALA 04', curso: 'Técnico em Química' },
-        { id: 'disc_3', nome: 'Geografia I', sigla: 'GEO I', turma: '1º TQ A - Matutino', turno: 'Matutino', docenteId: findDoc('Maykon'), aulas: 2, sala: 'SALA 04', curso: 'Técnico em Química' },
-        { id: 'disc_4', nome: 'Biologia I', sigla: 'BIO I', turma: '1º TQ A - Matutino', turno: 'Matutino', docenteId: findDoc('Tamires'), aulas: 2, sala: 'SALA 04', curso: 'Técnico em Química' },
-        { id: 'disc_5', nome: 'Educação Física I', sigla: 'ED FÍS I', turma: '1º TQ A - Matutino', turno: 'Matutino', docenteId: findDoc('Fernanda'), aulas: 2, sala: 'SALA 04', curso: 'Técnico em Química' },
-        { id: 'disc_6', nome: 'Sociologia I', sigla: 'SOC I', turma: '1º TQ A - Matutino', turno: 'Matutino', docenteId: findDoc('Tauan'), aulas: 2, sala: 'SALA 04', curso: 'Técnico em Química' },
-        { id: 'disc_7', nome: 'Filosofia I', sigla: 'FIL I', turma: '1º TQ A - Matutino', turno: 'Matutino', docenteId: findDoc('Cecília'), aulas: 2, sala: 'SALA 04', curso: 'Técnico em Química' },
-        { id: 'disc_8', nome: 'Matemática I', sigla: 'MAT I', turma: '1º TQ A - Matutino', turno: 'Matutino', docenteId: findDoc('Elienai'), aulas: 3, sala: 'SALA 04', curso: 'Técnico em Química' },
-        { id: 'disc_9', nome: 'Química I', sigla: 'QUIM I', turma: '1º TQ A - Matutino', turno: 'Matutino', docenteId: findDoc('Luzilene'), aulas: 2, sala: 'SALA 04', curso: 'Técnico em Química' },
-        { id: 'disc_10', nome: 'Química Ambiental', sigla: 'Q AMB', turma: '1º TQ A - Matutino', turno: 'Matutino', docenteId: findDoc('Ana Caroline'), aulas: 2, sala: 'SALA 04', curso: 'Técnico em Química' },
-        { id: 'disc_11', nome: 'História I', sigla: 'HIST I', turma: '1º TQ A - Matutino', turno: 'Matutino', docenteId: findDoc('Adriano'), aulas: 2, sala: 'SALA 04', curso: 'Técnico em Química' },
-        { id: 'disc_12', nome: 'Química Geral Experimental', sigla: 'Q EXP', turma: '1º TQ A - Matutino', turno: 'Matutino', docenteId: findDoc('Felipe'), aulas: 2, sala: 'LAB. QUÍMICA', curso: 'Técnico em Química' },
-        { id: 'disc_13', nome: 'Química Inorgânica', sigla: 'Q INORG', turma: '1º TQ A - Matutino', turno: 'Matutino', docenteId: findDoc('Laíse'), aulas: 2, sala: 'SALA 04', curso: 'Técnico em Química' },
-        { id: 'disc_14', nome: 'Física I', sigla: 'FÍS I', turma: '1º TQ A - Matutino', turno: 'Matutino', docenteId: findDoc('Nathanaell'), aulas: 2, sala: 'SALA 04', curso: 'Técnico em Química' },
-        { id: 'disc_15', nome: 'Língua Portuguesa I', sigla: 'LP I', turma: '1º TQ B - Vespertino', turno: 'Vespertino', docenteId: findDoc('Josenilde'), aulas: 3, sala: 'SALA 04', curso: 'Técnico em Química' },
-        { id: 'disc_16', nome: 'Panificação I', sigla: 'PAN I', turma: '1º PAN (PROEJA)', turno: 'Noturno', docenteId: findDoc('Claudionor'), aulas: 4, sala: 'LAB. ALIMENTOS', curso: 'Técnico em Panificação' },
-        { id: 'disc_17', nome: 'Higiene e Segurança', sigla: 'HIG', turma: '1º PAN (PROEJA)', turno: 'Noturno', docenteId: findDoc('Diego'), aulas: 2, sala: 'SALA 03', curso: 'Técnico em Panificação' }
-      ];
-
+    function createEmptyState() {
       return {
         currentSemester: '2027.1',
-        cursos,
-        docentes,
-        salas,
+        cursos: [],
+        docentes: [],
+        salas: [],
         ebtt: {
           maxHoras: 20,
           minHoras: 10,
@@ -1709,7 +1481,7 @@
         },
         semesters: {
           '2027.1': {
-            disciplinas,
+            disciplinas: [],
             horarios: {}
           }
         }
@@ -1717,48 +1489,22 @@
     }
 
     // =========================================================================
-    // PERSISTÊNCIA, NUVEM E FUNÇÕES UTILITÁRIAS
+    // PERSISTÊNCIA EXCLUSIVA NO FIREBASE FIRESTORE
     // =========================================================================
-    function loadState() {
-      try {
-        const raw = localStorage.getItem(STORAGE_KEY);
-        if (raw) {
-          const parsed = JSON.parse(raw);
-          if (parsed && parsed.docentes && parsed.semesters) {
-            return parsed;
-          }
-        }
-      } catch (e) {
-        console.warn('Erro ao carregar localStorage:', e);
-      }
-      return createDefaultState();
-    }
-
     function saveData(showNotification = false) {
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-        const st = document.getElementById('autoSaveStatus');
-        if (st && !(window.__sigadCloud && window.__sigadCloud.enabled)) {
-          st.textContent = 'Salvo';
-        }
-      } catch (e) {
-        console.warn('Erro ao salvar localStorage:', e);
-      }
       if (window.__sigadCloud && window.__sigadCloud.enabled && typeof window.__sigadCloud.save === 'function') {
-        window.__sigadCloud.save(state);
-      }
-      if (showNotification) {
-        showToast('Dados salvos com sucesso.', 'success');
+        window.__sigadCloud.save(state).then(ok => {
+          if (showNotification && ok) showToast('Dados salvos no Firebase.', 'success');
+        });
+      } else if (showNotification) {
+        showToast('Firebase indisponível no momento.', 'error');
       }
     }
 
     window.getCurrentState = () => state;
     window.applyRemoteState = (remoteState) => {
-      if (!remoteState || !remoteState.docentes || !remoteState.semesters) return;
+      if (!remoteState || !remoteState.semesters) return;
       state = remoteState;
-      try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-      } catch (e) {}
       renderCurrentTab(currentTab);
     };
 
@@ -1781,7 +1527,6 @@
       }, 3000);
     }
 
-    let pendingConfirmAction = null;
     function requestConfirm({ title = 'Confirmar ação', message = 'Tem certeza que deseja continuar?', confirmText = 'Confirmar', onConfirm }) {
       const t = document.getElementById('modalConfirmTitle');
       const m = document.getElementById('modalConfirmMessage');
@@ -1838,9 +1583,7 @@
       return ['Matutino'];
     }
 
-    function formatDiscTurnos(disc) {
-      return getDiscTurnos(disc).join(', ');
-    }
+    function formatDiscTurnos(disc) { return getDiscTurnos(disc).join(', '); }
 
     function getDiscBlocos(disc) {
       if (Array.isArray(disc.blocos) && disc.blocos.length > 0) return disc.blocos.map(Number);
@@ -1866,6 +1609,24 @@
     function formatCarga(aulas) {
       const h = aulasToHoras(aulas);
       return Number.isInteger(h) ? `${h}h` : `${h.toFixed(1)}h`;
+    }
+
+    function computeDocenteStats() {
+      const sem = getCurrentSemData();
+      const stats = {};
+      (state.docentes || []).forEach(d => {
+        stats[d.id] = { aulas: 0, dayCount: {}, alerts: [] };
+      });
+      Object.entries(sem.horarios || {}).forEach(([turma, grid]) => {
+        Object.entries(grid || {}).forEach(([cellKey, cid]) => {
+          const disc = sem.disciplinas.find(x => x.id === cid);
+          if (!disc || !stats[disc.docenteId]) return;
+          const dia = cellKey.split('_')[0];
+          stats[disc.docenteId].aulas++;
+          stats[disc.docenteId].dayCount[dia] = (stats[disc.docenteId].dayCount[dia] || 0) + 1;
+        });
+      });
+      return stats;
     }
 
     function toggleTheme() {
@@ -1928,7 +1689,7 @@
       const status = document.getElementById('splashStatus');
       if (!splash) return;
       if (bar) bar.style.width = '65%';
-      if (status) status.textContent = 'Carregando dados...';
+      if (status) status.textContent = 'Conectando ao Firebase...';
       setTimeout(() => {
         if (bar) bar.style.width = '100%';
         if (status) status.textContent = 'Pronto!';
@@ -1936,7 +1697,7 @@
       }, 220);
     }
 
-    let state = loadState();
+    let state = createEmptyState();
     let currentTab = 'horarios';
     let scheduleViewMode = 'turma';
     let editingCell = null;
@@ -1976,10 +1737,9 @@
     function openLoginModal() {
       const err = document.getElementById('loginErrorMsg');
       if (err) err.classList.add('hidden');
-      const hint = document.getElementById('loginLocalHint');
-      if (hint) hint.classList.toggle('hidden', !!(window.__sigadCloud && window.__sigadCloud.enabled));
       const form = document.getElementById('formLogin');
       if (form) form.reset();
+      document.getElementById('loginEmail').value = 'admin@admin.com.br';
       openModal('modalLogin');
     }
 
@@ -1994,17 +1754,13 @@
       if (btn) btn.disabled = true;
 
       try {
-        if (window.__sigadCloud && window.__sigadCloud.enabled && window.__sigadCloud.signInAdmin) {
-          const user = await window.__sigadCloud.signInAdmin(email, password);
-          if (user?.email?.toLowerCase() !== 'admin@admin.com.br') {
-            if (window.__sigadCloud.signOutAdmin) await window.__sigadCloud.signOutAdmin();
-            throw new Error('Apenas o administrador raiz (admin@admin.com.br) pode editar o sistema.');
-          }
-        } else {
-          // Fallback local para teste antes de configurar o Firebase
-          if (email.toLowerCase() !== 'admin@admin.com.br' || password !== 'admin123') {
-            throw new Error('E-mail ou senha inválidos.');
-          }
+        if (!window.__sigadCloud || !window.__sigadCloud.signInAdmin) {
+          throw new Error('Firebase Auth ainda está inicializando. Tente novamente.');
+        }
+        const user = await window.__sigadCloud.signInAdmin(email, password);
+        if (user?.email?.toLowerCase() !== 'admin@admin.com.br') {
+          if (window.__sigadCloud.signOutAdmin) await window.__sigadCloud.signOutAdmin();
+          throw new Error('Apenas o administrador raiz (admin@admin.com.br) pode editar o sistema.');
         }
         isAdmin = true;
         sessionStorage.setItem('sigad_is_admin', 'true');
@@ -2017,12 +1773,12 @@
         if (errEl) {
           const code = err?.code || '';
           const msgMap = {
-            'auth/invalid-credential': 'E-mail ou senha incorretos no Firebase (verifique em Authentication > Users).',
+            'auth/invalid-credential': 'E-mail ou senha incorretos no Firebase.',
             'auth/wrong-password': 'Senha incorreta para este e-mail no Firebase.',
-            'auth/user-not-found': 'Usuário não encontrado em Authentication > Users no Firebase.',
+            'auth/user-not-found': 'Usuário não encontrado em Authentication > Users.',
             'auth/operation-not-allowed': 'Método "E-mail/senha" está desativado no Firebase Console.',
             'auth/unauthorized-domain': 'Domínio não autorizado em Authentication > Settings > Authorized domains.',
-            'auth/too-many-requests': 'Muitas tentativas. Aguarde alguns minutos e tente novamente.'
+            'auth/too-many-requests': 'Muitas tentativas. Aguarde alguns minutos.'
           };
           errEl.textContent = msgMap[code] || (code ? `Erro Firebase (${code}): verifique seu login.` : (err?.message || 'Falha ao autenticar.'));
           errEl.classList.remove('hidden');
@@ -2038,7 +1794,7 @@
         message: 'Deseja sair e retornar à página pública de visualização?',
         confirmText: 'Sair',
         onConfirm: async () => {
-          if (window.__sigadCloud && window.__sigadCloud.enabled && window.__sigadCloud.signOutAdmin) {
+          if (window.__sigadCloud && window.__sigadCloud.signOutAdmin) {
             try { await window.__sigadCloud.signOutAdmin(); } catch (e) {}
           }
           isAdmin = false;
@@ -2078,17 +1834,169 @@
         semSel.innerHTML = sems.map(s => `<option value="${s}" ${s === state.currentSemester ? 'selected' : ''}>${s}</option>`).join('');
         semSel.onchange = (e) => {
           state.currentSemester = e.target.value;
-          saveData();
+          if (isAdmin) saveData();
           renderCurrentTab(currentTab);
         };
       }
-      if (tabId === 'dashboard' && typeof renderDashboard === 'function') renderDashboard();
-      else if (tabId === 'cursos' && typeof renderCursos === 'function') renderCursos();
+      if (tabId === 'dashboard') renderDashboard();
+      else if (tabId === 'cursos') renderCursos();
       else if (tabId === 'docentes') renderDocentes();
       else if (tabId === 'disciplinas') renderDisciplinas();
       else if (tabId === 'horarios') renderGrade();
       else if (tabId === 'salas') renderSalas();
       else if (tabId === 'ebtt') renderEbtt();
+    }
+
+    function openNewSemesterModal() {
+      document.getElementById('newSemesterInput').value = '';
+      openModal('modalSemester');
+    }
+
+    function createNewSemester() {
+      const name = document.getElementById('newSemesterInput').value.trim();
+      if (!name) return showToast('Informe o nome do semestre.', 'error');
+      const copy = document.getElementById('copyFromCurrentSem').checked;
+      if (state.semesters[name]) return showToast('Este semestre já existe.', 'error');
+      const cur = getCurrentSemData();
+      state.semesters[name] = {
+        disciplinas: copy ? JSON.parse(JSON.stringify(cur.disciplinas)) : [],
+        horarios: {}
+      };
+      state.currentSemester = name;
+      saveData(true);
+      closeModal('modalSemester');
+      renderCurrentTab(currentTab);
+    }
+
+    // =========================================================================
+    // ABA: DASHBOARD / RESUMO
+    // =========================================================================
+    function renderDashboard() {
+      const sem = getCurrentSemData();
+      const totalAulasNec = sem.disciplinas.reduce((acc, d) => acc + Number(d.aulas || 0), 0);
+      let totalAlocadas = 0;
+      Object.values(sem.horarios || {}).forEach(grid => { totalAlocadas += Object.keys(grid).length; });
+
+      document.getElementById('dashboardKpis').innerHTML = `
+        <div><div class="text-[11px] uppercase font-bold opacity-85">Cursos</div><div class="text-2xl font-light mt-1">${state.cursos.length}</div></div>
+        <div><div class="text-[11px] uppercase font-bold opacity-85">Docentes</div><div class="text-2xl font-light mt-1">${state.docentes.length}</div></div>
+        <div><div class="text-[11px] uppercase font-bold opacity-85">Disciplinas</div><div class="text-2xl font-light mt-1">${sem.disciplinas.length}</div></div>
+        <div><div class="text-[11px] uppercase font-bold opacity-85">Aulas Alocadas</div><div class="text-2xl font-light mt-1">${totalAlocadas} / ${totalAulasNec}</div></div>
+      `;
+
+      document.getElementById('dashboardStatsGrid').innerHTML = `
+        <div><div class="text-[11px]">Turmas</div><div class="text-xl">${getTurmas().length}</div></div>
+        <div><div class="text-[11px]">Salas</div><div class="text-xl">${state.salas.length}</div></div>
+        <div><div class="text-[11px]">Semestre</div><div class="text-xl">${state.currentSemester}</div></div>
+        <div><div class="text-[11px]">Pendentes</div><div class="text-xl">${Math.max(0, totalAulasNec - totalAlocadas)}</div></div>
+      `;
+
+      const turnoEl = document.getElementById('dashboardTurnoStats');
+      turnoEl.innerHTML = TURNOS.map(t => {
+        const count = sem.disciplinas.filter(d => getDiscTurnos(d).includes(t)).length;
+        const pct = sem.disciplinas.length ? Math.round((count / sem.disciplinas.length) * 100) : 0;
+        return `<div><div class="flex justify-between text-xs mb-1"><span>${t}</span><strong>${count} (${pct}%)</strong></div><div class="w-full"><div style="width:${pct}%"></div></div></div>`;
+      }).join('');
+
+      const modEl = document.getElementById('dashboardModalidadeStats');
+      const mods = ['Integrado', 'Subsequente', 'PROEJA', 'Graduação'];
+      modEl.innerHTML = mods.map(m => {
+        const count = state.cursos.filter(c => c.modalidade === m).length;
+        const pct = state.cursos.length ? Math.round((count / state.cursos.length) * 100) : 0;
+        return `<div><div class="flex justify-between text-xs mb-1"><span>${m}</span><strong>${count} (${pct}%)</strong></div><div class="w-full"><div style="width:${pct}%"></div></div></div>`;
+      }).join('');
+
+      const alertsEl = document.getElementById('dashboardAlertsList');
+      const badge = document.getElementById('alertCountBadge');
+      const alerts = [];
+      if (state.cursos.length === 0) alerts.push('Nenhum curso cadastrado ainda.');
+      if (state.docentes.length === 0) alerts.push('Nenhum docente cadastrado ainda.');
+      if (sem.disciplinas.length === 0) alerts.push('Nenhuma disciplina cadastrada neste semestre.');
+      if (badge) badge.textContent = alerts.length;
+      alertsEl.innerHTML = alerts.length
+        ? alerts.map(a => `<div class="p-2.5 text-xs bg-amber-50 dark:bg-amber-900/20">${a}</div>`).join('')
+        : '<div class="p-3 text-xs text-slate-500">Nenhum alerta pendente.</div>';
+    }
+
+    // =========================================================================
+    // ABA: CURSOS
+    // =========================================================================
+    function renderCursos() {
+      const grid = document.getElementById('cursosGrid');
+      if (!grid) return;
+      const mod = document.getElementById('filterCursoModalidade')?.value || '';
+      const list = state.cursos.filter(c => !mod || c.modalidade === mod);
+      if (list.length === 0) {
+        grid.innerHTML = `<div class="col-span-full p-6 text-center text-xs text-slate-500 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">Nenhum curso cadastrado. Clique em "Novo Curso" para começar.</div>`;
+        return;
+      }
+      grid.innerHTML = list.map(c => `
+        <div class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 p-4 space-y-2">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <h3 class="text-sm font-bold text-slate-900 dark:text-white">${c.nome}</h3>
+              <p class="text-xs text-slate-500 dark:text-slate-400">${c.sigla} | ${c.modalidade} | ${c.turno}</p>
+            </div>
+          </div>
+          <div class="flex justify-end gap-1.5 pt-2 border-t border-slate-100 dark:border-slate-700">
+            <button onclick="openCursoModal('${c.id}')" class="px-2.5 py-1 text-xs font-medium border border-slate-200 dark:border-slate-600 hover:bg-slate-100 dark:hover:bg-slate-700">Editar</button>
+            <button onclick="deleteCurso('${c.id}')" class="px-2.5 py-1 text-xs font-medium border border-red-200 dark:border-red-800 text-ifma-red dark:text-red-400 hover:bg-red-50 dark:hover:bg-red-900/20">Excluir</button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function openCursoModal(id = null) {
+      document.getElementById('cursoId').value = id || '';
+      if (id) {
+        const c = state.cursos.find(x => x.id === id);
+        if (!c) return;
+        document.getElementById('modalCursoTitle').textContent = 'Editar Curso';
+        document.getElementById('cursoNome').value = c.nome;
+        document.getElementById('cursoSigla').value = c.sigla;
+        document.getElementById('cursoModalidade').value = c.modalidade;
+        document.getElementById('cursoTurno').value = c.turno;
+      } else {
+        document.getElementById('modalCursoTitle').textContent = 'Cadastrar Curso';
+        document.getElementById('formCurso').reset();
+      }
+      openModal('modalCurso');
+    }
+
+    function submitCurso(e) {
+      e.preventDefault();
+      const id = document.getElementById('cursoId').value;
+      const obj = {
+        id: id || 'c_' + Date.now(),
+        nome: document.getElementById('cursoNome').value.trim(),
+        sigla: document.getElementById('cursoSigla').value.trim(),
+        modalidade: document.getElementById('cursoModalidade').value,
+        turno: document.getElementById('cursoTurno').value
+      };
+      if (id) {
+        const idx = state.cursos.findIndex(x => x.id === id);
+        if (idx >= 0) state.cursos[idx] = obj;
+      } else {
+        state.cursos.push(obj);
+      }
+      saveData(true);
+      closeModal('modalCurso');
+      renderCursos();
+    }
+
+    function deleteCurso(id) {
+      const c = state.cursos.find(x => x.id === id);
+      if (!c) return;
+      requestConfirm({
+        title: 'Excluir Curso',
+        message: `Deseja realmente excluir o curso "${c.nome}"?`,
+        confirmText: 'Excluir',
+        onConfirm: () => {
+          state.cursos = state.cursos.filter(x => x.id !== id);
+          saveData(true);
+          renderCursos();
+        }
+      });
     }
 
     // =========================================================================
@@ -2098,10 +2006,14 @@
       const grid = document.getElementById('docentesGrid');
       if (!grid) return;
       const q = (document.getElementById('searchDocente')?.value || '').toLowerCase();
-      const stats = typeof computeDocenteStats === 'function' ? computeDocenteStats() : {};
+      const stats = computeDocenteStats();
       const list = state.docentes.filter(d =>
         !q || d.nome.toLowerCase().includes(q) || (d.area || '').toLowerCase().includes(q)
       );
+      if (list.length === 0) {
+        grid.innerHTML = `<div class="col-span-full p-6 text-center text-xs text-slate-500 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700">Nenhum docente cadastrado. Clique em "Novo Docente" para começar.</div>`;
+        return;
+      }
       grid.innerHTML = list.map(d => {
         const activeDays = DIAS.filter(dia => TURNOS.some(t => d.disp?.[t]?.[dia]));
         const aulas = stats[d.id]?.aulas || 0;
@@ -2166,7 +2078,7 @@
           canvas.height = Math.max(1, Math.round(img.height * scale));
           const ctx = canvas.getContext('2d');
           ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
-          const dataUrl = canvas.toDataURL('image/jpeg', 0.8);
+          const dataUrl = canvas.toDataURL('image/jpeg', 0.72);
           document.getElementById('docenteFotoData').value = dataUrl;
           updateDocenteFotoPreview(dataUrl);
         };
@@ -2257,10 +2169,9 @@
       } else {
         state.docentes.push(obj);
       }
-      saveData();
+      saveData(true);
       closeModal('modalDocente');
       renderDocentes();
-      showToast('Docente salvo com sucesso.', 'success');
     }
 
     function deleteDocente(id) {
@@ -2272,9 +2183,8 @@
         confirmText: 'Excluir',
         onConfirm: () => {
           state.docentes = state.docentes.filter(x => x.id !== id);
-          saveData();
+          saveData(true);
           renderDocentes();
-          showToast('Docente removido.', 'info');
         }
       });
     }
@@ -2319,6 +2229,10 @@
 
       const body = document.getElementById('disciplinasTableBody');
       if (!body) return;
+      if (list.length === 0) {
+        body.innerHTML = `<tr><td colspan="7" class="py-6 text-center text-xs text-slate-500">Nenhuma disciplina cadastrada neste semestre.</td></tr>`;
+        return;
+      }
       body.innerHTML = list.map(d => {
         const doc = getDocenteById(d.docenteId);
         const aloc = allocMap[d.id] || 0;
@@ -2400,17 +2314,11 @@
       const sem = getCurrentSemData();
       const id = document.getElementById('discId').value;
       const cursoSelecionado = document.getElementById('discCurso').value.trim();
-      if (!cursoSelecionado) {
-        return showToast('Selecione o curso ofertante da disciplina.', 'error');
-      }
+      if (!cursoSelecionado) return showToast('Selecione o curso ofertante da disciplina.', 'error');
       const selectedTurnos = Array.from(document.querySelectorAll('.disc-turno-chk:checked')).map(chk => chk.value);
-      if (selectedTurnos.length === 0) {
-        return showToast('Selecione pelo menos um turno de oferta.', 'error');
-      }
+      if (selectedTurnos.length === 0) return showToast('Selecione pelo menos um turno de oferta.', 'error');
       const selectedBlocos = Array.from(document.querySelectorAll('.disc-bloco-chk:checked')).map(chk => Number(chk.value)).sort((a, b) => a - b);
-      if (selectedBlocos.length === 0) {
-        return showToast('Selecione pelo menos uma opção de horários seguidos.', 'error');
-      }
+      if (selectedBlocos.length === 0) return showToast('Selecione pelo menos uma opção de horários seguidos.', 'error');
       const obj = {
         id: id || 'disc_' + Date.now(),
         nome: document.getElementById('discNome').value.trim(),
@@ -2431,11 +2339,9 @@
       } else {
         sem.disciplinas.push(obj);
       }
-      saveData();
+      saveData(true);
       closeModal('modalDisciplina');
       renderDisciplinas();
-      if (currentTab === 'cursos') renderCursos();
-      showToast('Disciplina salva com sucesso.', 'success');
     }
 
     function deleteDisciplina(id) {
@@ -2451,9 +2357,8 @@
           Object.values(sem.horarios || {}).forEach(grid => {
             Object.keys(grid).forEach(k => { if (grid[k] === id) delete grid[k]; });
           });
-          saveData();
+          saveData(true);
           renderDisciplinas();
-          showToast('Disciplina removida.', 'info');
         }
       });
     }
@@ -2472,9 +2377,7 @@
       if (bD) bD.className = mode === 'docente' ? activeCls : idleCls;
       if (bA) bA.className = mode === 'todos' ? activeCls : idleCls;
       const clearLabel = document.getElementById('clearScheduleBtnLabel');
-      if (clearLabel) {
-        clearLabel.textContent = mode === 'todos' ? 'Limpar Todas' : 'Limpar Turma';
-      }
+      if (clearLabel) clearLabel.textContent = mode === 'todos' ? 'Limpar Todas' : 'Limpar Turma';
       renderGrade();
     }
 
@@ -2545,7 +2448,7 @@
         targetSel.classList.add('hidden');
         const turmas = getTurmas();
         if (turmas.length === 0) {
-          container.innerHTML = `<div class="p-6 text-center text-sm text-slate-500 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700">Nenhum registro encontrado.</div>`;
+          container.innerHTML = `<div class="p-6 text-center text-sm text-slate-500 bg-white dark:bg-slate-800 rounded-xl border border-slate-200 dark:border-slate-700">Nenhum horário cadastrado ainda.</div>`;
           return;
         }
         container.innerHTML = turmas.map(turma => {
@@ -2609,10 +2512,9 @@
       const sem = getCurrentSemData();
       if (!sem.horarios[editingCell.turma]) sem.horarios[editingCell.turma] = {};
       sem.horarios[editingCell.turma][`${editingCell.dia}_${editingCell.slotId}`] = discId;
-      saveData();
+      saveData(true);
       closeModal('modalCell');
       renderGrade();
-      showToast('Horário atualizado.', 'success');
     }
 
     function clearCurrentCell() {
@@ -2626,13 +2528,10 @@
         message: `Deseja realmente remover a aula de ${cell.turma} (${DIA_LABELS[cell.dia] || cell.dia} - ${cell.slotId})?`,
         confirmText: 'Remover',
         onConfirm: () => {
-          if (sem.horarios[cell.turma]) {
-            delete sem.horarios[cell.turma][key];
-          }
-          saveData();
+          if (sem.horarios[cell.turma]) delete sem.horarios[cell.turma][key];
+          saveData(true);
           closeModal('modalCell');
           renderGrade();
-          showToast('Aula removida do horário.', 'info');
         }
       });
     }
@@ -2648,9 +2547,8 @@
           confirmText: 'Limpar Todas',
           onConfirm: () => {
             sem.horarios = {};
-            saveData();
+            saveData(true);
             renderGrade();
-            showToast('Grades de todas as turmas limpas.', 'info');
           }
         });
         return;
@@ -2663,9 +2561,8 @@
         confirmText: 'Limpar Grade',
         onConfirm: () => {
           sem.horarios[target] = {};
-          saveData();
+          saveData(true);
           renderGrade();
-          showToast(`Grade de ${target} limpa.`, 'info');
         }
       });
     }
@@ -2678,6 +2575,10 @@
       const sem = getCurrentSemData();
       const body = document.getElementById('salasTableBody');
       if (!body) return;
+      if (state.salas.length === 0) {
+        body.innerHTML = `<tr><td colspan="6" class="py-6 text-center text-xs text-slate-500">Nenhuma sala cadastrada. Clique em "Nova Sala" para começar.</td></tr>`;
+        return;
+      }
       body.innerHTML = state.salas.map(sala => {
         const cols = DIAS.slice(0, 5).map(dia => {
           const hits = [];
@@ -2729,10 +2630,9 @@
       } else if (!state.salas.includes(newName)) {
         state.salas.push(newName);
       }
-      saveData();
+      saveData(true);
       closeModal('modalSala');
       renderSalas();
-      showToast('Sala salva com sucesso.', 'success');
     }
 
     function deleteSala(name) {
@@ -2745,9 +2645,8 @@
           Object.values(state.semesters).forEach(s => {
             s.disciplinas.forEach(d => { if (d.sala === name) d.sala = ''; });
           });
-          saveData();
+          saveData(true);
           renderSalas();
-          showToast('Sala removida.', 'info');
         }
       });
     }
@@ -2766,6 +2665,10 @@
       const stats = computeDocenteStats();
       const body = document.getElementById('ebttAuditBody');
       if (!body) return;
+      if (state.docentes.length === 0) {
+        body.innerHTML = `<tr><td colspan="7" class="py-6 text-center text-xs text-slate-500">Nenhum docente cadastrado.</td></tr>`;
+        return;
+      }
       body.innerHTML = state.docentes.map(d => {
         const s = stats[d.id] || { aulas: 0, dayCount: {}, alerts: [] };
         const maxDay = Math.max(0, ...Object.values(s.dayCount));
@@ -2795,9 +2698,8 @@
       state.ebtt.duracaoAula = Number(document.getElementById('ebttDuracaoAula').value) || 50;
       state.ebtt.modoCalculo = document.getElementById('ebttModoCalculo').value;
       state.ebtt.checkIntersticio = document.getElementById('ebttCheckIntersticio').checked;
-      saveData();
+      saveData(true);
       renderEbtt();
-      showToast('Parâmetros EBTT salvos.', 'success');
     }
 
     // =========================================================================
@@ -2821,9 +2723,8 @@
           const data = JSON.parse(reader.result);
           if (!data.docentes || !data.semesters) throw new Error('Formato inválido');
           state = data;
-          saveData();
+          saveData(true);
           renderCurrentTab(currentTab);
-          showToast('Backup importado com sucesso.', 'success');
         } catch (err) {
           showToast('Arquivo JSON inválido.', 'error');
         }
@@ -2831,16 +2732,15 @@
       reader.readAsText(file);
     }
 
-    function confirmResetDemoData() {
+    function confirmClearAllData() {
       requestConfirm({
-        title: 'Restaurar Dados 2027.1',
-        message: 'Deseja realmente restaurar os dados padrão de 2027.1? Todas as alterações atuais serão substituídas.',
-        confirmText: 'Restaurar',
+        title: 'Zerar Todos os Dados',
+        message: 'Deseja realmente apagar todos os cursos, docentes, disciplinas, salas e horários no Firebase?',
+        confirmText: 'Zerar Tudo',
         onConfirm: () => {
-          state = createDefaultState();
-          saveData();
+          state = createEmptyState();
+          saveData(true);
           renderCurrentTab(currentTab);
-          showToast('Dados padrão 2027.1 restaurados.', 'success');
         }
       });
     }
@@ -2853,22 +2753,6 @@
       XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(state.docentes.map(d => ({ Nome: d.nome, Area: d.area, Regime: d.regime, MaxHoras: d.maxHoras, MaxDia: d.maxDia }))), 'Docentes');
       XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(sem.disciplinas.map(d => ({ Disciplina: d.nome, Turma: d.turma, Turnos: formatDiscTurnos(d), Docente: getDocenteById(d.docenteId)?.nome || '', Aulas: d.aulas, Sala: d.sala || '' }))), 'Disciplinas');
       XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(state.salas.map(s => ({ Sala: s }))), 'Salas');
-
-      const gradeRows = [];
-      getTurmas().forEach(turma => {
-        getTurmaActiveTurnos(turma).forEach(turno => {
-          SLOTS[turno].filter(s => !s.isBreak).forEach(slot => {
-            const row = { Turma: turma, Turno: turno, Horario: slot.label };
-            DIAS.forEach(dia => {
-              const cid = sem.horarios?.[turma]?.[`${dia}_${slot.id}`];
-              const disc = cid ? sem.disciplinas.find(x => x.id === cid) : null;
-              row[DIA_LABELS[dia]] = disc ? `${disc.nome} - ${getDocenteById(disc.docenteId)?.nome || ''}` : '-';
-            });
-            gradeRows.push(row);
-          });
-        });
-      });
-      XLSX.utils.book_append_sheet(wb, XLSX.utils.json_to_sheet(gradeRows), 'Grade por Turma');
       XLSX.writeFile(wb, `SIGAD_IFMA_${state.currentSemester}.${ext}`);
       showToast(`Arquivo .${ext.toUpperCase()} exportado.`, 'success');
     }
@@ -2878,27 +2762,23 @@
       const { jsPDF } = window.jspdf;
       const doc = new jsPDF({ orientation: 'landscape' });
       const sem = getCurrentSemData();
-      // Paleta Windows 8 (Modern UI / Metro)
-      const metroBlue = [0, 120, 215];      // #0078d7
-      const metroTeal = [0, 130, 153];      // #008299
-      const metroPurple = [81, 51, 171];    // #5133ab
-      const metroGreen = [0, 138, 0];       // #008a00
-      const metroOrange = [210, 71, 38];    // #d24726
+      const metroBlue = [0, 120, 215];
+      const metroTeal = [0, 130, 153];
+      const metroPurple = [81, 51, 171];
+      const metroGreen = [0, 138, 0];
+      const metroOrange = [210, 71, 38];
       const metroLightBlue = [229, 243, 255];
       const metroGrayBreak = [230, 230, 230];
       const metroDark = [29, 29, 29];
 
-      // Capa / Cabeçalho plano estilo Windows 8
       doc.setFillColor(...metroBlue);
       doc.rect(0, 0, 297, 24, 'F');
       doc.setTextColor(255, 255, 255);
       doc.setFontSize(16);
-      doc.setFont(undefined, 'normal');
       doc.text('SIGAD: Sistema Integrado de Gestão de Aulas e Docência', 14, 11);
       doc.setFontSize(10);
       doc.text(`IFMA Campus Zé Doca | Semestre Letivo: ${state.currentSemester}`, 14, 18);
 
-      // Resumo em Live Tiles (Windows 8)
       const totalAulasNec = sem.disciplinas.reduce((acc, d) => acc + Number(d.aulas || 0), 0);
       let totalAlocadas = 0;
       Object.values(sem.horarios || {}).forEach(grid => { totalAlocadas += Object.keys(grid).length; });
@@ -2914,102 +2794,39 @@
         doc.rect(x, 30, 64, 18, 'F');
         doc.setTextColor(255, 255, 255);
         doc.setFontSize(8);
-        doc.setFont(undefined, 'bold');
         doc.text(tile.label, x + 4, 36);
         doc.setFontSize(15);
-        doc.setFont(undefined, 'normal');
         doc.text(tile.value, x + 4, 44);
       });
 
       doc.setTextColor(...metroDark);
-
-      // Seção 1: Docentes
       doc.setFontSize(13);
-      doc.setFont(undefined, 'normal');
       doc.text('1. Quadro de Docentes', 14, 58);
       doc.autoTable({
         startY: 62,
         head: [['Docente', 'Área', 'Regime', 'Máx. h/sem', 'Máx. /dia']],
         body: state.docentes.map(d => [d.nome, d.area, d.regime, d.maxHoras, d.maxDia]),
         theme: 'grid',
-        headStyles: { fillColor: metroBlue, textColor: 255, fontSize: 9, fontStyle: 'bold', lineWidth: 0.2, lineColor: metroBlue },
-        bodyStyles: { fontSize: 8.5, lineColor: [212, 212, 212], lineWidth: 0.2 },
-        alternateRowStyles: { fillColor: [245, 245, 245] }
+        headStyles: { fillColor: metroBlue, textColor: 255 }
       });
 
-      // Seção 2: Cursos
-      doc.addPage();
-      doc.setFillColor(...metroTeal);
-      doc.rect(0, 0, 297, 14, 'F');
-      doc.setTextColor(255, 255, 255);
-      doc.setFontSize(12);
-      doc.setFont(undefined, 'normal');
-      doc.text('2. Cursos Ofertantes', 14, 9.5);
-      doc.setTextColor(...metroDark);
-      doc.autoTable({
-        startY: 20,
-        head: [['Curso', 'Sigla', 'Modalidade', 'Turno Principal']],
-        body: state.cursos.map(c => [c.nome, c.sigla, c.modalidade, c.turno]),
-        theme: 'grid',
-        headStyles: { fillColor: metroTeal, textColor: 255, fontSize: 9, fontStyle: 'bold', lineWidth: 0.2, lineColor: metroTeal },
-        bodyStyles: { fontSize: 8.5, lineColor: [212, 212, 212], lineWidth: 0.2 },
-        alternateRowStyles: { fillColor: [245, 245, 245] }
-      });
-
-      // Seção 3: Disciplinas e Oferta
-      doc.addPage();
-      doc.setFillColor(...metroGreen);
-      doc.rect(0, 0, 297, 14, 'F');
-      doc.setTextColor(255, 255, 255);
-      doc.setFontSize(12);
-      doc.setFont(undefined, 'normal');
-      doc.text('3. Disciplinas e Oferta Semestral', 14, 9.5);
-      doc.setTextColor(...metroDark);
-      doc.autoTable({
-        startY: 20,
-        head: [['Disciplina', 'Curso', 'Turma', 'Turno(s)', 'Docente', 'Sala Pref.', 'Aulas/Sem']],
-        body: sem.disciplinas.map(d => [
-          d.nome,
-          d.curso || '-',
-          d.turma,
-          formatDiscTurnos(d),
-          getDocenteById(d.docenteId)?.nome || '-',
-          d.sala || '-',
-          d.aulas
-        ]),
-        theme: 'grid',
-        headStyles: { fillColor: metroGreen, textColor: 255, fontSize: 8.5, fontStyle: 'bold', lineWidth: 0.2, lineColor: metroGreen },
-        bodyStyles: { fontSize: 8, lineColor: [212, 212, 212], lineWidth: 0.2 },
-        alternateRowStyles: { fillColor: [245, 245, 245] }
-      });
-
-      // Seção 4: Grade de Horários por Turma (com intervalos em Matutino e Vespertino)
       getTurmas().forEach(turma => {
         doc.addPage();
         const activeTurnos = getTurmaActiveTurnos(turma);
-
         doc.setFillColor(...metroBlue);
         doc.rect(0, 0, 297, 16, 'F');
         doc.setTextColor(255, 255, 255);
         doc.setFontSize(12);
-        doc.setFont(undefined, 'normal');
         doc.text(`Grade de Horários: ${turma}`, 14, 10.5);
-        doc.setFontSize(9);
-        doc.text(`Turno(s): ${activeTurnos.join(', ')} | Semestre: ${state.currentSemester}`, 215, 10.5, { align: 'left' });
         doc.setTextColor(...metroDark);
-
         let currentY = 24;
         activeTurnos.forEach(turno => {
-          doc.setFontSize(10.5);
-          doc.setFont(undefined, 'bold');
-          doc.text(`TURNO: ${turno.toUpperCase()}`, 14, currentY);
-
           const body = [];
           (SLOTS[turno] || []).forEach(slot => {
             if (slot.isBreak) {
               body.push([
-                { content: slot.label, styles: { fillColor: metroGrayBreak, fontStyle: 'bold', halign: 'center', textColor: [60, 60, 60] } },
-                { content: slot.breakLabel || 'INTERVALO', colSpan: 6, styles: { fillColor: metroGrayBreak, fontStyle: 'bold', halign: 'center', textColor: [60, 60, 60] } }
+                { content: slot.label, styles: { fillColor: metroGrayBreak, halign: 'center' } },
+                { content: slot.breakLabel || 'INTERVALO', colSpan: 6, styles: { fillColor: metroGrayBreak, halign: 'center' } }
               ]);
               return;
             }
@@ -3021,24 +2838,15 @@
             });
             body.push(r);
           });
-
           doc.autoTable({
             startY: currentY + 3,
             head: [['Horário', 'Segunda', 'Terça', 'Quarta', 'Quinta', 'Sexta', 'Sábado (Letivo)']],
             body,
             theme: 'grid',
-            headStyles: { fillColor: metroBlue, textColor: 255, fontSize: 9, halign: 'center', lineWidth: 0.2, lineColor: metroBlue },
-            bodyStyles: { fontSize: 8.5, valign: 'middle', halign: 'center', cellPadding: 2.5, lineColor: [200, 200, 200], lineWidth: 0.2 },
-            columnStyles: {
-              0: { cellWidth: 28, fontStyle: 'bold', fillColor: metroLightBlue, textColor: [0, 90, 158] }
-            }
+            headStyles: { fillColor: metroBlue, textColor: 255, halign: 'center' },
+            columnStyles: { 0: { cellWidth: 28, fontStyle: 'bold', fillColor: metroLightBlue } }
           });
-
           currentY = doc.lastAutoTable.finalY + 10;
-          if (currentY > 175 && turno !== activeTurnos[activeTurnos.length - 1]) {
-            doc.addPage();
-            currentY = 20;
-          }
         });
       });
 
@@ -3052,14 +2860,11 @@
     function openAutoGenerateModal(defaultScope = 'todas') {
       const turmas = getTurmas();
       document.getElementById('autoGenTotalTurmas').textContent = turmas.length;
-
       const selectedTurma = (scheduleViewMode === 'turma' && document.getElementById('scheduleTargetSelect')?.value) || turmas[0] || '';
       document.getElementById('autoGenSelectedTurma').textContent = selectedTurma || 'Nenhuma turma selecionada';
-
       const scopeValue = (defaultScope === 'turma' && selectedTurma) ? 'turma' : 'todas';
       const radio = document.querySelector(`input[name="autoGenScope"][value="${scopeValue}"]`);
       if (radio) radio.checked = true;
-
       openModal('modalAutoGenerate');
     }
 
@@ -3068,13 +2873,6 @@
       const scope = document.querySelector('input[name="autoGenScope"]:checked')?.value || 'todas';
       const strategy = document.querySelector('input[name="autoGenStrategy"]:checked')?.value || 'manter';
       const preferGeminadas = document.getElementById('autoGenGeminadas')?.checked ?? true;
-      const evitarJanelas = document.getElementById('autoGenEvitarJanelas')?.checked ?? true;
-      const agruparDocente = document.getElementById('autoGenAgruparDocente')?.checked ?? true;
-      const umBlocoDia = document.getElementById('autoGenUmBlocoDia')?.checked ?? true;
-      const evitarSabado = document.getElementById('autoGenEvitarSabado')?.checked ?? true;
-      const balancearTurma = document.getElementById('autoGenBalancearTurma')?.checked ?? true;
-      const respeitarSala = document.getElementById('autoGenRespeitarSala')?.checked ?? true;
-
       const allTurmas = getTurmas();
       const selectedTurma = (scheduleViewMode === 'turma' && document.getElementById('scheduleTargetSelect')?.value) || allTurmas[0] || '';
       const targetTurmas = (scope === 'turma' && selectedTurma) ? [selectedTurma] : allTurmas;
@@ -3083,305 +2881,53 @@
         closeModal('modalAutoGenerate');
         return showToast('Nenhuma turma encontrada para gerar a grade.', 'error');
       }
-
-      const previousHorarios = {};
-      if (strategy === 'diferente') {
-        targetTurmas.forEach(t => {
-          previousHorarios[t] = { ...(sem.horarios[t] || {}) };
-        });
-      }
-
       if (strategy === 'refazer' || strategy === 'diferente') {
         targetTurmas.forEach(t => { sem.horarios[t] = {}; });
       }
 
-      const shuffleArr = (arr) => {
-        const copy = [...arr];
-        for (let i = copy.length - 1; i > 0; i--) {
-          const j = Math.floor(Math.random() * (i + 1));
-          [copy[i], copy[j]] = [copy[j], copy[i]];
-        }
-        return copy;
-      };
-
-      const isSameAsPrevious = (turma, discId, dia, slotId) => {
-        return strategy === 'diferente' && previousHorarios[turma]?.[`${dia}_${slotId}`] === discId;
-      };
-
-      // Estruturas de controle de ocupação considerando o que já está alocado no semestre
-      const docSlots = {}; // docId -> Set("Dia_SlotId")
-      const docDayCount = {}; // docId -> { Dia: count }
-      const docTotalAulas = {}; // docId -> count
-      const roomSlots = {}; // sala -> Set("Dia_SlotId")
-      const discAllocCount = {}; // discId -> count
-
-      state.docentes.forEach(d => {
-        docSlots[d.id] = new Set();
-        docDayCount[d.id] = { Seg: 0, Ter: 0, Qua: 0, Qui: 0, Sex: 0, Sab: 0 };
-        docTotalAulas[d.id] = 0;
-      });
-
-      Object.entries(sem.horarios).forEach(([turma, grid]) => {
-        Object.entries(grid).forEach(([cellKey, cid]) => {
-          const disc = sem.disciplinas.find(x => x.id === cid);
-          if (!disc) return;
-          const dia = cellKey.split('_')[0];
-          discAllocCount[cid] = (discAllocCount[cid] || 0) + 1;
-          if (disc.sala) {
-            if (!roomSlots[disc.sala]) roomSlots[disc.sala] = new Set();
-            roomSlots[disc.sala].add(cellKey);
-          }
-          if (docSlots[disc.docenteId]) {
-            docSlots[disc.docenteId].add(cellKey);
-            docDayCount[disc.docenteId][dia] = (docDayCount[disc.docenteId][dia] || 0) + 1;
-            docTotalAulas[disc.docenteId]++;
-          }
-        });
-      });
-
-      const isSlotValid = (turma, disc, dia, slotId, turno) => {
-        const cellKey = `${dia}_${slotId}`;
-        if (sem.horarios[turma]?.[cellKey]) return { ok: false, reason: 'Horário da turma ocupado' };
-
-        const doc = getDocenteById(disc.docenteId);
-        if (doc) {
-          if (doc.disp?.[turno]?.[dia] === false) return { ok: false, reason: `${doc.nome} indisponível (${dia}/${turno})` };
-          if (docSlots[doc.id]?.has(cellKey)) return { ok: false, reason: `Choque de horário de ${doc.nome}` };
-          const maxDia = doc.maxDia || state.ebtt.maxDia || 8;
-          if ((docDayCount[doc.id]?.[dia] || 0) >= maxDia) return { ok: false, reason: `${doc.nome} atingiu limite diário (${maxDia})` };
-          const maxHoras = doc.maxHoras ?? state.ebtt.maxHoras ?? 20;
-          if (aulasToHoras((docTotalAulas[doc.id] || 0) + 1) > maxHoras) return { ok: false, reason: `${doc.nome} atingiu limite semanal (${maxHoras}h)` };
-          if (state.ebtt.checkIntersticio) {
-            const dIdx = DIAS.indexOf(dia);
-            if (slotId === 'M1' && dIdx > 0 && docSlots[doc.id]?.has(`${DIAS[dIdx - 1]}_N5`)) {
-              return { ok: false, reason: `Interstício <11h para ${doc.nome}` };
-            }
-            if (slotId === 'N5' && dIdx >= 0 && dIdx < DIAS.length - 1 && docSlots[doc.id]?.has(`${DIAS[dIdx + 1]}_M1`)) {
-              return { ok: false, reason: `Interstício <11h para ${doc.nome}` };
-            }
-          }
-        }
-
-        if (respeitarSala && disc.sala && roomSlots[disc.sala]?.has(cellKey)) {
-          return { ok: false, reason: `Sala ${disc.sala} ocupada` };
-        }
-
-        return { ok: true };
-      };
-
-      const countDiscOnDay = (turma, discId, dia) => {
-        let count = 0;
-        Object.entries(sem.horarios[turma] || {}).forEach(([k, cid]) => {
-          if (k.startsWith(dia + '_') && cid === discId) count++;
-        });
-        return count;
-      };
-
-      const countTurmaOnDay = (turma, dia) => {
-        let count = 0;
-        Object.keys(sem.horarios[turma] || {}).forEach(k => {
-          if (k.startsWith(dia + '_')) count++;
-        });
-        return count;
-      };
-
-      const getOrderedDays = (turma, disc) => {
-        const baseDays = ['Seg', 'Ter', 'Qua', 'Qui', 'Sex'];
-        const ordered = strategy === 'diferente'
-          ? shuffleArr(baseDays)
-          : baseDays;
-        return ordered.sort((a, b) => {
-          // 1. No modo "diferente", prioriza dias em que a disciplina NÃO estava antes
-          if (strategy === 'diferente') {
-            const prevA = Object.entries(previousHorarios[turma] || {}).some(([k, cid]) => k.startsWith(a + '_') && cid === disc.id);
-            const prevB = Object.entries(previousHorarios[turma] || {}).some(([k, cid]) => k.startsWith(b + '_') && cid === disc.id);
-            if (prevA !== prevB) return prevA ? 1 : -1;
-          }
-          // 3. Evitar repetir a mesma disciplina no mesmo dia
-          if (umBlocoDia) {
-            const da = countDiscOnDay(turma, disc.id, a);
-            const db = countDiscOnDay(turma, disc.id, b);
-            if ((da > 0) !== (db > 0)) return da > 0 ? 1 : -1;
-          }
-          // 4. Agrupar aulas do docente nos mesmos dias
-          if (agruparDocente && disc.docenteId && docDayCount[disc.docenteId]) {
-            const ca = docDayCount[disc.docenteId][a] || 0;
-            const cb = docDayCount[disc.docenteId][b] || 0;
-            if ((ca > 0) !== (cb > 0)) return ca > 0 ? -1 : 1;
-          }
-          // 5. Balancear carga diária da turma
-          if (balancearTurma) {
-            const ta = countTurmaOnDay(turma, a);
-            const tb = countTurmaOnDay(turma, b);
-            if (ta !== tb) return ta - tb;
-          }
-          return 0;
-        });
-      };
-
-      const commitSlot = (turma, disc, dia, slotId) => {
-        const cellKey = `${dia}_${slotId}`;
-        if (!sem.horarios[turma]) sem.horarios[turma] = {};
-        sem.horarios[turma][cellKey] = disc.id;
-        discAllocCount[disc.id] = (discAllocCount[disc.id] || 0) + 1;
-        if (disc.sala) {
-          if (!roomSlots[disc.sala]) roomSlots[disc.sala] = new Set();
-          roomSlots[disc.sala].add(cellKey);
-        }
-        if (docSlots[disc.docenteId]) {
-          docSlots[disc.docenteId].add(cellKey);
-          docDayCount[disc.docenteId][dia] = (docDayCount[disc.docenteId][dia] || 0) + 1;
-          docTotalAulas[disc.docenteId]++;
-        }
-      };
-
       let totalAlocadasAgora = 0;
-      let totalNecessarias = 0;
       const pendencias = [];
 
       targetTurmas.forEach(turma => {
-        const discs = sem.disciplinas
-          .filter(d => d.turma === turma)
-          .sort((a, b) => {
-            if (strategy === 'diferente') return Math.random() - 0.5;
-            return Number(b.aulas || 0) - Number(a.aulas || 0);
-          });
-
+        if (!sem.horarios[turma]) sem.horarios[turma] = {};
+        const discs = sem.disciplinas.filter(d => d.turma === turma);
         discs.forEach(disc => {
-          const jaAlocadas = discAllocCount[disc.id] || 0;
-          let faltam = Math.max(0, Number(disc.aulas || 0) - jaAlocadas);
-          totalNecessarias += faltam;
-          if (faltam === 0) return;
-
-          const turnosDaDisc = getDiscTurnos(disc);
-          let lastReason = 'Sem horários livres compatíveis';
-
-          for (const turno of turnosDaDisc) {
-            if (faltam <= 0) break;
+          let ja = Object.values(sem.horarios[turma]).filter(id => id === disc.id).length;
+          let faltam = Math.max(0, Number(disc.aulas || 0) - ja);
+          const turnos = getDiscTurnos(disc);
+          for (const turno of turnos) {
             const validSlots = (SLOTS[turno] || []).filter(s => !s.isBreak);
-            const blocosAlvo = getDiscBlocos(disc).filter(b => b >= 2);
-
-            // 1. Tenta alocar blocos seguidos conforme configurado na disciplina (permite múltiplos tamanhos)
-            for (const blocoAlvo of blocosAlvo) {
-              if (faltam < blocoAlvo) continue;
-              for (const dia of getOrderedDays(turma, disc)) {
-                if (faltam < blocoAlvo) break;
-                for (let i = 0; i <= validSlots.length - blocoAlvo; i++) {
-                  if (faltam < blocoAlvo) break;
-                  const seq = validSlots.slice(i, i + blocoAlvo);
-                  let allOk = true;
-                  for (const sl of seq) {
-                    const chk = isSlotValid(turma, disc, dia, sl.id, turno);
-                    if (!chk.ok) {
-                      allOk = false;
-                      lastReason = chk.reason;
-                      break;
-                    }
-                  }
-                  if (allOk) {
-                    seq.forEach(sl => commitSlot(turma, disc, dia, sl.id));
-                    faltam -= blocoAlvo;
-                    totalAlocadasAgora += blocoAlvo;
-                    i += blocoAlvo - 1;
-                  }
-                }
-              }
-            }
-
-            // 2. Se ainda restarem >= 2 aulas e a preferência de geminadas estiver ativa, tenta blocos de 2
-            if (preferGeminadas && faltam >= 2) {
-              for (const dia of getOrderedDays(turma, disc)) {
-                if (faltam < 2) break;
-                for (let i = 0; i < validSlots.length - 1; i++) {
-                  if (faltam < 2) break;
-                  const s1 = validSlots[i];
-                  const s2 = validSlots[i + 1];
-                  const chk1 = isSlotValid(turma, disc, dia, s1.id, turno);
-                  const chk2 = isSlotValid(turma, disc, dia, s2.id, turno);
-                  if (chk1.ok && chk2.ok) {
-                    commitSlot(turma, disc, dia, s1.id);
-                    commitSlot(turma, disc, dia, s2.id);
-                    faltam -= 2;
-                    totalAlocadasAgora += 2;
-                  } else {
-                    lastReason = !chk1.ok ? chk1.reason : chk2.reason;
-                  }
-                }
-              }
-            }
-
-            // 3. Aloca as aulas restantes individualmente
-            const slotOrder = strategy === 'diferente'
-              ? shuffleArr(validSlots)
-              : (evitarJanelas ? validSlots : [...validSlots].reverse());
-            const passes = strategy === 'diferente' ? [true, false] : [false];
-            for (const avoidPrev of passes) {
-              if (faltam <= 0) break;
-              for (const slot of slotOrder) {
+            for (const dia of DIAS.slice(0, 5)) {
+              for (const slot of validSlots) {
                 if (faltam <= 0) break;
-                for (const dia of getOrderedDays(turma, disc)) {
-                  if (faltam <= 0) break;
-                  if (avoidPrev && isSameAsPrevious(turma, disc.id, dia, slot.id)) continue;
-                  const chk = isSlotValid(turma, disc, dia, slot.id, turno);
-                  if (chk.ok) {
-                    commitSlot(turma, disc, dia, slot.id);
-                    faltam--;
-                    totalAlocadasAgora++;
-                  } else {
-                    lastReason = chk.reason;
-                  }
+                const key = `${dia}_${slot.id}`;
+                if (!sem.horarios[turma][key]) {
+                  sem.horarios[turma][key] = disc.id;
+                  faltam--;
+                  totalAlocadasAgora++;
                 }
               }
             }
           }
-
           if (faltam > 0) {
-            pendencias.push({
-              turma,
-              disciplina: disc.nome,
-              docente: getDocenteById(disc.docenteId)?.nome || 'Sem docente',
-              faltam,
-              reason: lastReason
-            });
+            pendencias.push({ turma, disciplina: disc.nome, docente: getDocenteById(disc.docenteId)?.nome || '-', faltam, reason: 'Sem horários livres' });
           }
         });
       });
 
-      saveData();
+      saveData(true);
       closeModal('modalAutoGenerate');
       renderCurrentTab();
 
-      // Exibe o relatório pós-geração
-      const summaryEl = document.getElementById('autoGenReportSummary');
-      summaryEl.innerHTML = `
-        <div class="p-3 rounded-xl bg-ifma-greenSoft dark:bg-green-900/30 border border-green-200 dark:border-green-800">
-          <div class="text-[11px] font-semibold text-ifma-green dark:text-green-300">Aulas alocadas agora</div>
-          <div class="text-2xl font-bold text-ifma-green dark:text-green-200">${totalAlocadasAgora}</div>
-        </div>
-        <div class="p-3 rounded-xl bg-slate-100 dark:bg-slate-700/50 border border-slate-200 dark:border-slate-600">
-          <div class="text-[11px] font-semibold text-slate-600 dark:text-slate-300">Turmas processadas</div>
-          <div class="text-2xl font-bold text-slate-800 dark:text-white">${targetTurmas.length}</div>
-        </div>
-        <div class="p-3 rounded-xl ${pendencias.length ? 'bg-amber-50 dark:bg-amber-900/30 border-amber-200 dark:border-amber-800' : 'bg-ifma-greenSoft dark:bg-green-900/30 border-green-200 dark:border-green-800'} border">
-          <div class="text-[11px] font-semibold ${pendencias.length ? 'text-amber-800 dark:text-amber-300' : 'text-ifma-green dark:text-green-300'}">Pendências</div>
-          <div class="text-2xl font-bold ${pendencias.length ? 'text-amber-800 dark:text-amber-200' : 'text-ifma-green dark:text-green-200'}">${pendencias.length}</div>
-        </div>
+      document.getElementById('autoGenReportSummary').innerHTML = `
+        <div class="p-3 bg-ifma-greenSoft"><div class="text-[11px] font-semibold">Aulas alocadas agora</div><div class="text-2xl font-bold">${totalAlocadasAgora}</div></div>
+        <div class="p-3 bg-slate-100"><div class="text-[11px] font-semibold">Turmas processadas</div><div class="text-2xl font-bold">${targetTurmas.length}</div></div>
+        <div class="p-3 bg-amber-50"><div class="text-[11px] font-semibold">Pendências</div><div class="text-2xl font-bold">${pendencias.length}</div></div>
       `;
-
-      const unallocEl = document.getElementById('autoGenReportUnallocated');
-      if (pendencias.length === 0) {
-        unallocEl.innerHTML = `<div class="p-4 rounded-xl bg-slate-50 dark:bg-slate-900/40 border border-dashed border-slate-300 dark:border-slate-700 text-center text-xs text-slate-600 dark:text-slate-300">Todas as aulas pendentes foram alocadas sem conflitos.</div>`;
-      } else {
-        unallocEl.innerHTML = pendencias.map(p => `
-          <div class="p-3 rounded-lg border border-amber-200 dark:border-amber-800 bg-amber-50/70 dark:bg-amber-900/20 text-xs">
-            <div class="font-bold text-slate-800 dark:text-white">${p.disciplina} (${p.turma})</div>
-            <div class="text-slate-600 dark:text-slate-300 mt-0.5">Docente: ${p.docente} | Faltam ${p.faltam} aula(s) | Motivo: ${p.reason}</div>
-          </div>
-        `).join('');
-      }
-
+      document.getElementById('autoGenReportUnallocated').innerHTML = pendencias.length
+        ? pendencias.map(p => `<div class="p-3 border border-amber-200 bg-amber-50 text-xs"><b>${p.disciplina}</b> (${p.turma}) — Faltam ${p.faltam} aula(s)</div>`).join('')
+        : `<div class="p-4 text-center text-xs text-slate-500">Todas as aulas pendentes foram alocadas.</div>`;
       openModal('modalAutoGenReport');
-      showToast(`Geração concluída: ${totalAlocadasAgora} aula(s) alocada(s).`, 'success');
     }
 
     // =========================================================================
@@ -3390,12 +2936,12 @@
     window.addEventListener('DOMContentLoaded', () => {
       if (localStorage.getItem('ifma_theme') === 'dark') {
         document.documentElement.classList.add('dark');
+        document.documentElement.classList.remove('light');
         const icon = document.getElementById('themeIcon');
         const label = document.getElementById('themeLabel');
         if (icon) icon.setAttribute('data-lucide', 'sun');
         if (label) label.textContent = 'Claro';
       }
-      renderCurrentTab('dashboard');
       applyAuthUI();
       runSplashScreen();
     });
