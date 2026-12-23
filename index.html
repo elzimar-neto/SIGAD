@@ -362,13 +362,61 @@
       visibility: hidden;
       pointer-events: none;
     }
+
+    /* Animação do mamute andando na tela de carregamento */
+    @keyframes mammothWalk {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      25% { transform: translateY(-4px) rotate(-1.5deg); }
+      50% { transform: translateY(0px) rotate(0deg); }
+      75% { transform: translateY(-4px) rotate(1.5deg); }
+    }
+    @keyframes mammothMove {
+      0% { transform: translateX(-180px) translateY(0) rotate(0deg); opacity: 1; }
+      74% { transform: translateX(185px) translateY(0) rotate(0deg); opacity: 1; }
+      78% { transform: translateX(202px) translateY(4px) rotate(18deg); opacity: 1; }
+      90% { transform: translateX(218px) translateY(58px) rotate(68deg); opacity: 0.75; }
+      100% { transform: translateX(226px) translateY(96px) rotate(88deg); opacity: 0; }
+    }
+    @keyframes legSwingA {
+      0%, 100% { transform: rotate(-16deg); }
+      50% { transform: rotate(16deg); }
+    }
+    @keyframes legSwingB {
+      0%, 100% { transform: rotate(16deg); }
+      50% { transform: rotate(-16deg); }
+    }
+    .mammoth-track {
+      position: relative;
+      width: 100%;
+      height: 54px;
+      overflow: visible;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      margin-bottom: 0px;
+    }
+    .mammoth-mover {
+      animation: mammothMove 3.2s linear infinite;
+    }
+    .mammoth-body {
+      animation: mammothWalk 0.5s ease-in-out infinite;
+      transform-origin: center bottom;
+    }
+    .mammoth-leg-a {
+      transform-origin: top center;
+      animation: legSwingA 0.5s ease-in-out infinite;
+    }
+    .mammoth-leg-b {
+      transform-origin: top center;
+      animation: legSwingB 0.5s ease-in-out infinite;
+    }
   </style>
 </head>
 <body class="bg-slate-50 text-slate-900 dark:bg-black dark:text-zinc-100 min-h-screen flex transition-colors duration-150 overflow-x-hidden">
 
   <!-- Tela Inicial de Carregamento Institucional -->
   <div id="splashScreen" class="fixed inset-0 z-[100] bg-white dark:bg-black flex flex-col items-center justify-center p-6">
-    <div class="w-16 h-16 rounded-xl p-2 bg-white border border-slate-200 dark:border-zinc-800 shadow-sm mb-5 flex items-center justify-center">
+    <div class="w-16 h-16 rounded-xl p-2 bg-white border border-slate-200 dark:border-zinc-800 shadow-sm mb-4 flex items-center justify-center">
       <svg viewBox="0 0 100 132" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="IFMA">
         <circle cx="15" cy="15" r="14" fill="#CD191E"/>
         <rect x="36" y="1" width="28" height="28" rx="3" fill="#2F9E41"/>
@@ -382,10 +430,46 @@
         <rect x="36" y="106" width="28" height="25" rx="3" fill="#2F9E41"/>
       </svg>
     </div>
-    <h1 class="text-base font-bold text-slate-900 dark:text-white tracking-tight text-center">SIGAD: Sistema Integrado de Gestão de Aulas e Docência</h1>
-    <p class="text-[11px] uppercase tracking-wider text-slate-500 dark:text-zinc-400 mt-0.5 mb-5">Campus Zé Doca</p>
-    <div class="w-56 h-1.5 bg-slate-200 dark:bg-zinc-800 rounded-full overflow-hidden">
-      <div id="splashBar" class="h-full bg-ifma-green transition-all duration-200" style="width: 10%"></div>
+    <h1 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white tracking-tight text-center">SIGAD: Sistema Integrado de Gestão de Aulas e Docência</h1>
+    <p class="text-[11px] uppercase tracking-wider text-slate-500 dark:text-zinc-400 mt-0.5 mb-3">IFMA • Campus Zé Doca</p>
+
+    <!-- Animação do mamute andando sobre a barra de carregamento -->
+    <div class="w-80 sm:w-96">
+      <div class="mammoth-track" aria-hidden="true">
+        <div class="mammoth-mover">
+          <svg class="mammoth-body w-20 h-14 text-[#2F9E41] dark:text-[#4ade80]" viewBox="0 0 120 80" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <!-- Cauda -->
+            <path d="M18 36 Q10 42 12 50" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <!-- Pernas traseiras -->
+            <g class="mammoth-leg-a" style="transform-box: fill-box;">
+              <rect x="26" y="48" width="9" height="22" rx="3"/>
+            </g>
+            <g class="mammoth-leg-b" style="transform-box: fill-box;">
+              <rect x="38" y="48" width="9" height="22" rx="3" opacity="0.82"/>
+            </g>
+            <!-- Pernas dianteiras -->
+            <g class="mammoth-leg-b" style="transform-box: fill-box;">
+              <rect x="64" y="48" width="9" height="22" rx="3"/>
+            </g>
+            <g class="mammoth-leg-a" style="transform-box: fill-box;">
+              <rect x="75" y="48" width="9" height="22" rx="3" opacity="0.82"/>
+            </g>
+            <!-- Corpo peludo -->
+            <path d="M18 42 C18 22, 42 14, 62 18 C78 14, 92 22, 92 38 C92 50, 82 56, 68 56 L30 56 C20 56, 18 50, 18 42 Z"/>
+            <!-- Orelha -->
+            <ellipse cx="78" cy="30" rx="5" ry="7" opacity="0.75"/>
+            <!-- Olho -->
+            <circle cx="86" cy="27" r="1.8" fill="#ffffff"/>
+            <!-- Tromba -->
+            <path d="M90 34 C102 36, 108 46, 104 58 C102 63, 98 63, 97 59 C96 55, 99 54, 100 50 C101 44, 96 41, 88 41 Z"/>
+            <!-- Presa curva -->
+            <path d="M88 42 Q104 50 112 38 Q106 58 86 48 Z" fill="#f5f0e1"/>
+          </svg>
+        </div>
+      </div>
+      <div class="w-full h-2.5 bg-slate-200 dark:bg-zinc-800 overflow-hidden">
+        <div id="splashBar" class="h-full bg-[#2F9E41] transition-all duration-300" style="width: 10%"></div>
+      </div>
     </div>
     <p id="splashStatus" class="text-[11px] text-slate-500 dark:text-zinc-400 mt-2.5">Inicializando sistema...</p>
   </div>
@@ -468,10 +552,28 @@
         <button onclick="toggleMobileSidebar()" class="lg:hidden p-1.5 rounded-md border border-slate-200 dark:border-zinc-700 text-slate-600 dark:text-zinc-300">
           <i data-lucide="menu" class="w-4 h-4"></i>
         </button>
+        <!-- Logo IFMA + Nome na barra superior (visível na página inicial e para todos) -->
+        <div class="w-8 h-8 p-1 flex items-center justify-center bg-white border border-white/40 shrink-0">
+          <svg viewBox="0 0 100 132" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="IFMA">
+            <circle cx="15" cy="15" r="14" fill="#CD191E"/>
+            <rect x="36" y="1" width="28" height="28" rx="3" fill="#2F9E41"/>
+            <rect x="71" y="1" width="28" height="28" rx="3" fill="#2F9E41"/>
+            <rect x="1" y="36" width="28" height="28" rx="3" fill="#2F9E41"/>
+            <rect x="36" y="36" width="28" height="28" rx="3" fill="#2F9E41"/>
+            <rect x="1" y="71" width="28" height="28" rx="3" fill="#2F9E41"/>
+            <rect x="36" y="71" width="28" height="28" rx="3" fill="#2F9E41"/>
+            <rect x="71" y="71" width="28" height="28" rx="3" fill="#2F9E41"/>
+            <rect x="1" y="106" width="28" height="25" rx="3" fill="#2F9E41"/>
+            <rect x="36" y="106" width="28" height="25" rx="3" fill="#2F9E41"/>
+          </svg>
+        </div>
         <div class="truncate">
           <h1 class="text-sm font-bold text-slate-900 dark:text-white leading-tight truncate">
-            SIGAD: Sistema Integrado de Gestão de Aulas e Docência
+            SIGAD
           </h1>
+          <p class="text-[10px] text-white/90 uppercase tracking-wider leading-tight truncate">
+            Campus Zé Doca
+          </p>
         </div>
       </div>
 
@@ -531,12 +633,6 @@
           </div>
         </div>
 
-        <!-- Toggle Tema -->
-        <button onclick="toggleTheme()" id="themeToggleBtn" title="Alternar modo claro / tela preta" class="flex items-center gap-1.5 px-2.5 py-1.5 bg-white dark:bg-zinc-900 hover:bg-slate-100 dark:hover:bg-zinc-800 border border-slate-200 dark:border-zinc-700 text-slate-700 dark:text-zinc-200 rounded-md text-xs font-medium transition">
-          <i id="themeIcon" data-lucide="moon" class="w-3.5 h-3.5"></i>
-          <span id="themeLabel" class="hidden md:inline">Escuro</span>
-        </button>
-
         <!-- Botão de Login / Logout Admin -->
         <button id="adminLoginBtn" onclick="openLoginModal()" class="flex items-center gap-1.5 px-2.5 py-1.5 bg-white dark:bg-zinc-900 hover:bg-slate-100 dark:hover:bg-zinc-800 border border-slate-200 dark:border-zinc-700 text-slate-700 dark:text-zinc-200 rounded-md text-xs font-semibold transition">
           <i data-lucide="lock" class="w-3.5 h-3.5"></i>
@@ -560,9 +656,6 @@
             <p class="text-xs text-slate-500 dark:text-slate-400">Visão geral</p>
           </div>
           <div class="flex flex-wrap items-center gap-2">
-            <button onclick="openAutoGenerateModal('todas')" class="flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-ifma-green hover:bg-ifma-greenLight text-white text-xs font-bold transition shadow-sm">
-              Gerar Grade
-            </button>
             <button onclick="switchTab('horarios')" class="flex items-center gap-1.5 px-3 py-2 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-zinc-900 text-xs font-semibold transition">
               <i data-lucide="grid" class="w-4 h-4"></i> Abrir Grade
             </button>
@@ -692,9 +785,10 @@
       <!-- ABA 4: GRADE DE HORÁRIOS -->
       <section id="tab-horarios" class="tab-content hidden animate-fadeIn space-y-4">
         <div id="publicBanner" class="hidden bg-[#0078d7] text-white px-4 py-2.5 text-xs flex flex-wrap items-center justify-between gap-2">
-          <div class="flex items-center gap-2">
+          <div class="flex flex-wrap items-center gap-2">
             <i data-lucide="eye" class="w-4 h-4 shrink-0"></i>
             <span><strong>Visualização Pública</strong> | Consulte os horários das turmas e docentes (somente leitura).</span>
+            <span id="publicLastUpdatedBadge" class="px-2 py-0.5 bg-white/15 text-[11px] font-medium">Última atualização: ainda não gerada</span>
           </div>
           <button onclick="openLoginModal()" class="px-2.5 py-1 bg-white/20 hover:bg-white/30 text-white font-semibold transition">Entrar como Administrador</button>
         </div>
@@ -718,7 +812,7 @@
             </select>
           </div>
 
-          <div id="adminScheduleActions" class="flex flex-wrap items-center gap-2">
+          <div id="adminScheduleActions" class="hidden flex-wrap items-center gap-2">
             <button onclick="openAutoGenerateModal('turma')" class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-ifma-green hover:bg-ifma-greenLight text-white text-xs font-bold transition shadow-sm">
               Gerar Grade
             </button>
@@ -1254,7 +1348,12 @@
   </div>
 
   <!-- TOAST -->
-  <div id="toastContainer" class="fixed bottom-4 right-4 z-[60] flex flex-col gap-2 pointer-events-none"></div>
+  <div id="toastContainer" class="fixed bottom-16 right-4 z-[60] flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- BOTÃO FLUTUANTE DE TEMA (ESCURO / CLARO) -->
+  <button id="themeToggleBtn" title="Alternar modo claro / escuro (arraste para mover)" aria-label="Alternar modo claro / escuro" class="fixed bottom-20 right-4 z-50 w-9 h-9 flex items-center justify-center bg-[#0078d7] hover:bg-[#005a9e] text-white border-2 border-white dark:border-zinc-800 cursor-grab active:cursor-grabbing select-none touch-none transition-colors">
+    <i id="themeIcon" data-lucide="moon" class="w-4 h-4 pointer-events-none"></i>
+  </button>
 
   <!-- MODAL: LOGIN ADMINISTRADOR -->
   <div id="modalLogin" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-[80] hidden items-center justify-center p-4">
@@ -1491,7 +1590,33 @@
     // =========================================================================
     // PERSISTÊNCIA EXCLUSIVA NO FIREBASE FIRESTORE
     // =========================================================================
+    function formatLastUpdated(isoString) {
+      if (!isoString) return 'ainda não gerada';
+      const d = new Date(isoString);
+      if (Number.isNaN(d.getTime())) return 'ainda não gerada';
+      return d.toLocaleString('pt-BR', {
+        day: '2-digit',
+        month: '2-digit',
+        year: 'numeric',
+        hour: '2-digit',
+        minute: '2-digit'
+      });
+    }
+
+    function updateLastUpdatedBadge() {
+      const sem = getCurrentSemData();
+      const badge = document.getElementById('publicLastUpdatedBadge');
+      if (badge) {
+        badge.textContent = `Última atualização (${state.currentSemester}): ${formatLastUpdated(sem.lastUpdated)}`;
+      }
+    }
+
     function saveData(showNotification = false) {
+      const sem = getCurrentSemData();
+      if (sem) {
+        sem.lastUpdated = new Date().toISOString();
+      }
+      updateLastUpdatedBadge();
       if (window.__sigadCloud && window.__sigadCloud.enabled && typeof window.__sigadCloud.save === 'function') {
         window.__sigadCloud.save(state).then(ok => {
           if (showNotification && ok) showToast('Dados salvos no Firebase.', 'success');
@@ -1505,7 +1630,11 @@
     window.applyRemoteState = (remoteState) => {
       if (!remoteState || !remoteState.semesters) return;
       state = remoteState;
+      updateLastUpdatedBadge();
       renderCurrentTab(currentTab);
+      if (isAdmin && currentTab !== 'dashboard') {
+        renderDashboard();
+      }
     };
 
     function showToast(msg, type = 'info') {
@@ -1634,10 +1763,66 @@
       document.documentElement.classList.toggle('light', !isDark);
       localStorage.setItem('ifma_theme', isDark ? 'dark' : 'light');
       const icon = document.getElementById('themeIcon');
-      const label = document.getElementById('themeLabel');
       if (icon) icon.setAttribute('data-lucide', isDark ? 'sun' : 'moon');
-      if (label) label.textContent = isDark ? 'Claro' : 'Escuro';
       if (window.lucide) lucide.createIcons();
+    }
+
+    function initDraggableThemeButton() {
+      const btn = document.getElementById('themeToggleBtn');
+      if (!btn) return;
+      let dragging = false;
+      let moved = false;
+      let startX = 0, startY = 0, origLeft = 0, origTop = 0;
+
+      const onDown = (clientX, clientY) => {
+        dragging = true;
+        moved = false;
+        const rect = btn.getBoundingClientRect();
+        startX = clientX;
+        startY = clientY;
+        origLeft = rect.left;
+        origTop = rect.top;
+        btn.style.left = `${rect.left}px`;
+        btn.style.top = `${rect.top}px`;
+        btn.style.right = 'auto';
+        btn.style.bottom = 'auto';
+      };
+
+      const onMove = (clientX, clientY) => {
+        if (!dragging) return;
+        const dx = clientX - startX;
+        const dy = clientY - startY;
+        if (Math.abs(dx) > 4 || Math.abs(dy) > 4) moved = true;
+        const maxLeft = window.innerWidth - btn.offsetWidth - 4;
+        const maxTop = window.innerHeight - btn.offsetHeight - 4;
+        const newLeft = Math.max(4, Math.min(maxLeft, origLeft + dx));
+        const newTop = Math.max(4, Math.min(maxTop, origTop + dy));
+        btn.style.left = `${newLeft}px`;
+        btn.style.top = `${newTop}px`;
+      };
+
+      const onUp = () => {
+        if (!dragging) return;
+        dragging = false;
+        if (!moved) toggleTheme();
+      };
+
+      btn.addEventListener('mousedown', (e) => {
+        e.preventDefault();
+        onDown(e.clientX, e.clientY);
+      });
+      window.addEventListener('mousemove', (e) => onMove(e.clientX, e.clientY));
+      window.addEventListener('mouseup', onUp);
+
+      btn.addEventListener('touchstart', (e) => {
+        if (e.touches.length !== 1) return;
+        onDown(e.touches[0].clientX, e.touches[0].clientY);
+      }, { passive: true });
+      window.addEventListener('touchmove', (e) => {
+        if (!dragging || e.touches.length !== 1) return;
+        onMove(e.touches[0].clientX, e.touches[0].clientY);
+      }, { passive: true });
+      window.addEventListener('touchend', onUp);
     }
 
     function toggleDropdown(id) {
@@ -1688,13 +1873,17 @@
       const bar = document.getElementById('splashBar');
       const status = document.getElementById('splashStatus');
       if (!splash) return;
-      if (bar) bar.style.width = '65%';
-      if (status) status.textContent = 'Conectando ao Firebase...';
+      if (bar) bar.style.width = '30%';
+      if (status) status.textContent = 'Carregando SIGAD...';
+      setTimeout(() => {
+        if (bar) bar.style.width = '68%';
+        if (status) status.textContent = 'Sincronizando dados do semestre...';
+      }, 900);
       setTimeout(() => {
         if (bar) bar.style.width = '100%';
         if (status) status.textContent = 'Pronto!';
-        setTimeout(() => splash.classList.add('hidden-splash'), 180);
-      }, 220);
+        setTimeout(() => splash.classList.add('hidden-splash'), 350);
+      }, 2400);
     }
 
     let state = createEmptyState();
@@ -1722,7 +1911,10 @@
         logoutBtn.classList.toggle('flex', isAdmin);
       }
       if (publicBanner) publicBanner.classList.toggle('hidden', isAdmin);
-      if (adminActions) adminActions.classList.toggle('hidden', !isAdmin);
+      if (adminActions) {
+        adminActions.classList.toggle('hidden', !isAdmin);
+        adminActions.classList.toggle('flex', isAdmin);
+      }
       if (menuDadosRoot) menuDadosRoot.classList.toggle('hidden', !isAdmin);
       if (newSemBtn) newSemBtn.classList.toggle('hidden', !isAdmin);
 
@@ -1801,6 +1993,7 @@
           sessionStorage.removeItem('sigad_is_admin');
           currentTab = 'horarios';
           applyAuthUI();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
           showToast('Você saiu do modo administrador.', 'info');
         }
       });
@@ -1828,6 +2021,7 @@
     function renderCurrentTab(tabId = currentTab) {
       const badge = document.getElementById('badgeSemester');
       if (badge) badge.textContent = state.currentSemester;
+      updateLastUpdatedBadge();
       const semSel = document.getElementById('semesterSelect');
       if (semSel) {
         const sems = Object.keys(state.semesters || {});
@@ -2938,10 +3132,9 @@
         document.documentElement.classList.add('dark');
         document.documentElement.classList.remove('light');
         const icon = document.getElementById('themeIcon');
-        const label = document.getElementById('themeLabel');
         if (icon) icon.setAttribute('data-lucide', 'sun');
-        if (label) label.textContent = 'Claro';
       }
+      initDraggableThemeButton();
       applyAuthUI();
       runSplashScreen();
     });
