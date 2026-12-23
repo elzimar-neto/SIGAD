@@ -1420,7 +1420,7 @@
   <!-- Firebase SDK (Cloud Sync) -->
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
-    import { getAuth, signInAnonymously, signInWithCustomToken, signInWithEmailAndPassword, signOut } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import { getAuth, signInWithEmailAndPassword, signOut } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
     import { getFirestore, doc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
     // =========================================================================
@@ -1462,32 +1462,10 @@
         const app = initializeApp(firebaseConfig);
         const auth = getAuth(app);
         const db = getFirestore(app);
-
-        window.__sigadCloud.signInAdmin = async (email, password) => {
-          const cred = await signInWithEmailAndPassword(auth, email, password);
-          return cred.user;
-        };
-        window.__sigadCloud.signOutAdmin = async () => {
-          await signOut(auth);
-          try { await signInAnonymously(auth); } catch (e) {}
-        };
-        window.__sigadCloud.enabled = true;
-
-        // Regra 3: Autenticar ANTES de qualquer operação no Firestore
-        if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
-          await signInWithCustomToken(auth, __initial_auth_token);
-        } else {
-          await signInAnonymously(auth);
-        }
-
-        const user = auth.currentUser;
-        if (!user) return;
-
-        // Regra 1: Caminho público estrito
         const stateRef = doc(db, 'artifacts', appId, 'public', 'data', 'sigad', 'state');
         let ignoreNextSnapshot = false;
 
-        window.__sigadCloud.ready = true;
+        window.__sigadCloud.enabled = true;
         window.__sigadCloud.save = async (dataObj) => {
           if (!auth.currentUser) return false;
           try {
@@ -1503,11 +1481,27 @@
           } catch (err) {
             ignoreNextSnapshot = false;
             console.error('Erro ao salvar no Firebase:', err);
+            const st = document.getElementById('autoSaveStatus');
+            if (st) st.textContent = 'Erro na nuvem';
+            if (typeof showToast === 'function') {
+              showToast(`Erro ao gravar no Firestore (${err?.code || 'permissão'}).`, 'error');
+            }
             return false;
           }
         };
 
-        // Escuta alterações em tempo real de outros gestores
+        window.__sigadCloud.signInAdmin = async (email, password) => {
+          const cred = await signInWithEmailAndPassword(auth, email, password);
+          window.__sigadCloud.ready = true;
+          return cred.user;
+        };
+        window.__sigadCloud.signOutAdmin = async () => {
+          await signOut(auth);
+        };
+
+        // Sem login anônimo: leitura pública em tempo real diretamente do Firestore
+        window.__sigadCloud.ready = true;
+
         onSnapshot(
           stateRef,
           (snap) => {
@@ -1525,13 +1519,16 @@
                   console.warn('Erro ao aplicar estado remoto:', e);
                 }
               }
-            } else {
-              // Primeira execução na nuvem: envia o estado atual para inicializar
-              window.__sigadCloud.save(window.getCurrentState ? window.getCurrentState() : {});
             }
           },
           (error) => {
-            console.error('Erro na sincronização em tempo real do Firebase:', error);
+            if (error?.code === 'permission-denied') {
+              console.warn('SIGAD: Leitura pública bloqueada pelas regras do Firestore. Publique "allow read: if true;" em Firestore Database > Rules.');
+              const st = document.getElementById('autoSaveStatus');
+              if (st) st.textContent = 'Modo local';
+            } else {
+              console.error('Erro na sincronização em tempo real do Firebase:', error);
+            }
           }
         );
 
