@@ -1463,6 +1463,16 @@
         const auth = getAuth(app);
         const db = getFirestore(app);
 
+        window.__sigadCloud.signInAdmin = async (email, password) => {
+          const cred = await signInWithEmailAndPassword(auth, email, password);
+          return cred.user;
+        };
+        window.__sigadCloud.signOutAdmin = async () => {
+          await signOut(auth);
+          try { await signInAnonymously(auth); } catch (e) {}
+        };
+        window.__sigadCloud.enabled = true;
+
         // Regra 3: Autenticar ANTES de qualquer operação no Firestore
         if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
           await signInWithCustomToken(auth, __initial_auth_token);
@@ -1477,16 +1487,7 @@
         const stateRef = doc(db, 'artifacts', appId, 'public', 'data', 'sigad', 'state');
         let ignoreNextSnapshot = false;
 
-        window.__sigadCloud.enabled = true;
         window.__sigadCloud.ready = true;
-        window.__sigadCloud.signInAdmin = async (email, password) => {
-          const cred = await signInWithEmailAndPassword(auth, email, password);
-          return cred.user;
-        };
-        window.__sigadCloud.signOutAdmin = async () => {
-          await signOut(auth);
-          await signInAnonymously(auth);
-        };
         window.__sigadCloud.save = async (dataObj) => {
           if (!auth.currentUser) return false;
           try {
