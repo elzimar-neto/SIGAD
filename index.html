@@ -536,6 +536,11 @@
       <button onclick="switchTab('ebtt'); closeMobileSidebar()" data-tab="ebtt" title="Regras EBTT" class="tab-btn w-full flex items-center gap-2.5 px-3 py-2 text-xs rounded-md hover:bg-slate-100 dark:hover:bg-zinc-900 transition">
         <i data-lucide="shield-check" class="w-4 h-4 shrink-0"></i> <span class="nav-label">Regras EBTT</span>
       </button>
+
+      <div class="sidebar-section-title px-2.5 pt-4 pb-1.5 text-[10px] font-bold uppercase tracking-wider text-slate-400">Ajuda</div>
+      <button onclick="switchTab('manual'); closeMobileSidebar()" data-tab="manual" title="Manual do Admin" class="tab-btn w-full flex items-center gap-2.5 px-3 py-2 text-xs rounded-md hover:bg-slate-100 dark:hover:bg-zinc-900 transition">
+        <i data-lucide="help-circle" class="w-4 h-4 shrink-0"></i> <span class="nav-label">Manual do Admin</span>
+      </button>
     </nav>
 
     <!-- Rodapé do Sidebar -->
@@ -946,6 +951,150 @@
               </thead>
               <tbody id="ebttAuditBody" class="divide-y divide-slate-200 dark:divide-slate-700"></tbody>
             </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABA 7: MANUAL DO ADMINISTRADOR -->
+      <section id="tab-manual" class="tab-content hidden animate-fadeIn space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 class="text-lg font-bold text-slate-800 dark:text-white">Manual do Administrador</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Guia completo de uso do SIGAD — IFMA Campus Zé Doca (Versão 1.0)</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button onclick="switchTab('dashboard')" class="flex items-center gap-1.5 px-3 py-2 border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-zinc-900 text-xs font-semibold transition">
+              <i data-lucide="layout-dashboard" class="w-4 h-4"></i> Ir para o Resumo
+            </button>
+          </div>
+        </div>
+
+        <!-- Fluxo Recomendado em Live Tiles -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-white">
+          <div class="bg-[#0078d7] p-4">
+            <div class="text-[10px] uppercase font-bold tracking-wider opacity-85">Passo 1</div>
+            <div class="text-base font-semibold mt-1">Cadastros Base</div>
+            <p class="text-[11px] opacity-90 mt-1">Cadastre Cursos, Docentes (com disponibilidade) e Salas/Laboratórios.</p>
+          </div>
+          <div class="bg-[#008299] p-4">
+            <div class="text-[10px] uppercase font-bold tracking-wider opacity-85">Passo 2</div>
+            <div class="text-base font-semibold mt-1">Oferta Semestral</div>
+            <p class="text-[11px] opacity-90 mt-1">Em Disciplinas, vincule cada matéria à turma, curso, docente e sala.</p>
+          </div>
+          <div class="bg-[#008a00] p-4">
+            <div class="text-[10px] uppercase font-bold tracking-wider opacity-85">Passo 3</div>
+            <div class="text-base font-semibold mt-1">Grade de Horários</div>
+            <p class="text-[11px] opacity-90 mt-1">Use "Gerar Grade" ou clique diretamente nas células para alocar aulas.</p>
+          </div>
+          <div class="bg-[#5133ab] p-4">
+            <div class="text-[10px] uppercase font-bold tracking-wider opacity-85">Passo 4</div>
+            <div class="text-base font-semibold mt-1">Auditoria e Exportação</div>
+            <p class="text-[11px] opacity-90 mt-1">Confira as Regras EBTT e exporte em PDF, Excel (.XLSX) ou Calc (.ODS).</p>
+          </div>
+        </div>
+
+        <!-- Conteúdo Detalhado -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <!-- Bloco 1 -->
+          <div class="bg-white dark:bg-slate-800 border-2 border-[#0078d7] p-5 space-y-2.5">
+            <h3 class="text-sm font-bold text-[#0078d7] dark:text-[#4aa3ff] flex items-center gap-2">
+              <i data-lucide="shield" class="w-4 h-4"></i> 1. Acesso e Visão Pública
+            </h3>
+            <ul class="text-xs text-slate-700 dark:text-slate-300 space-y-1.5 list-disc pl-4">
+              <li><strong>Público externo (sem login):</strong> visualiza apenas a aba <em>Grade de Horários</em> em modo somente leitura, com a data e hora da última atualização do semestre.</li>
+              <li><strong>Administrador (logado):</strong> tem acesso ao menu lateral completo, cadastros, geração automática, backup e configurações EBTT.</li>
+              <li><strong>Autenticação:</strong> o login é gerenciado exclusivamente pelo <strong>Firebase Authentication</strong>. Para adicionar ou remover administradores, utilize o Console do Firebase (<em>Authentication &gt; Users</em> e <em>Firestore &gt; Rules</em>).</li>
+              <li><strong>Sair:</strong> ao clicar em <strong>Sair</strong>, o sistema encerra a sessão e retorna automaticamente para a página pública inicial.</li>
+            </ul>
+          </div>
+
+          <!-- Bloco 2 -->
+          <div class="bg-white dark:bg-slate-800 border-2 border-[#008299] p-5 space-y-2.5">
+            <h3 class="text-sm font-bold text-[#008299] dark:text-cyan-400 flex items-center gap-2">
+              <i data-lucide="calendar" class="w-4 h-4"></i> 2. Gestão de Semestres
+            </h3>
+            <ul class="text-xs text-slate-700 dark:text-slate-300 space-y-1.5 list-disc pl-4">
+              <li>Use o seletor de semestre no topo (ex.: <strong>2027.1</strong>) para alternar entre períodos letivos.</li>
+              <li>Clique no botão <strong>+</strong> ao lado do seletor para criar um novo semestre (ex.: <strong>2027.2</strong>).</li>
+              <li>Ao criar um novo semestre, você pode marcar a opção <strong>"Copiar disciplinas do semestre atual"</strong> para reaproveitar toda a oferta e apenas ajustar a nova grade.</li>
+              <li>Cada semestre guarda sua própria data/hora de última atualização exibida para o público externo.</li>
+            </ul>
+          </div>
+
+          <!-- Bloco 3 -->
+          <div class="bg-white dark:bg-slate-800 border-2 border-[#008a00] p-5 space-y-2.5">
+            <h3 class="text-sm font-bold text-[#008a00] dark:text-green-400 flex items-center gap-2">
+              <i data-lucide="graduation-cap" class="w-4 h-4"></i> 3. Cursos e Salas
+            </h3>
+            <ul class="text-xs text-slate-700 dark:text-slate-300 space-y-1.5 list-disc pl-4">
+              <li><strong>Cursos:</strong> cadastre nome, sigla, modalidade (<em>Integrado, Subsequente, PROEJA ou Graduação</em>) e turno principal. É necessário ter ao menos um curso antes de cadastrar disciplinas.</li>
+              <li><strong>Salas e Laboratórios:</strong> na aba <em>Salas</em>, clique em <strong>Nova Sala</strong> para cadastrar ambientes (ex.: <em>SALA 04</em>, <em>LAB. QUÍMICA</em>).</li>
+              <li>A tabela de Salas mostra automaticamente a ocupação de segunda a sexta por turno para evitar choques de espaço físico.</li>
+            </ul>
+          </div>
+
+          <!-- Bloco 4 -->
+          <div class="bg-white dark:bg-slate-800 border-2 border-[#8c0095] p-5 space-y-2.5">
+            <h3 class="text-sm font-bold text-[#8c0095] dark:text-fuchsia-400 flex items-center gap-2">
+              <i data-lucide="users" class="w-4 h-4"></i> 4. Docentes (Foto e Disponibilidade)
+            </h3>
+            <ul class="text-xs text-slate-700 dark:text-slate-300 space-y-1.5 list-disc pl-4">
+              <li>Clique em <strong>Novo Docente</strong> e informe nome, área de atuação, regime (<em>DE, 40h ou 20h</em>) e cargo/função (opcional).</li>
+              <li><strong>Foto:</strong> você pode enviar uma imagem do computador (JPG, PNG ou WebP); o sistema redimensiona automaticamente para manter o salvamento rápido no Firebase.</li>
+              <li><strong>Limites individuais:</strong> defina o máximo de horas semanais em sala e o máximo de horários por dia do docente.</li>
+              <li><strong>Matriz de Disponibilidade:</strong> marque os dias e turnos em que o docente pode ministrar aulas.</li>
+            </ul>
+          </div>
+
+          <!-- Bloco 5 -->
+          <div class="bg-white dark:bg-slate-800 border-2 border-[#d24726] p-5 space-y-2.5">
+            <h3 class="text-sm font-bold text-[#d24726] dark:text-orange-400 flex items-center gap-2">
+              <i data-lucide="book-open" class="w-4 h-4"></i> 5. Disciplinas e Oferta Semestral
+            </h3>
+            <ul class="text-xs text-slate-700 dark:text-slate-300 space-y-1.5 list-disc pl-4">
+              <li>Cadastre cada disciplina informando nome, sigla, <strong>curso ofertante</strong>, <strong>turma</strong> e <strong>docente</strong>.</li>
+              <li>Selecione um ou mais <strong>turnos de oferta</strong> (Matutino, Vespertino, Noturno) e a quantidade de <strong>aulas por semana</strong>.</li>
+              <li>Escolha os <strong>horários seguidos permitidos (bloco)</strong> (ex.: 2 para aulas geminadas) e a sala preferencial.</li>
+              <li>A coluna <em>Alocadas / Total</em> indica em verde quando todas as aulas já foram distribuídas na grade e em âmbar quando ainda há pendências.</li>
+            </ul>
+          </div>
+
+          <!-- Bloco 6 -->
+          <div class="bg-white dark:bg-slate-800 border-2 border-[#5133ab] p-5 space-y-2.5">
+            <h3 class="text-sm font-bold text-[#5133ab] dark:text-violet-400 flex items-center gap-2">
+              <i data-lucide="grid" class="w-4 h-4"></i> 6. Grade de Horários
+            </h3>
+            <ul class="text-xs text-slate-700 dark:text-slate-300 space-y-1.5 list-disc pl-4">
+              <li>Alterne entre <strong>Por Turma</strong>, <strong>Por Docente</strong> ou <strong>Todos</strong> para conferir a grade sob diferentes perspectivas.</li>
+              <li><strong>Edição manual:</strong> clique em qualquer célula da grade para alocar, trocar ou remover uma aula da turma.</li>
+              <li><strong>Geração automática:</strong> clique em <strong>Gerar Grade</strong>, escolha o escopo (<em>todas as turmas</em> ou <em>turma selecionada</em>) e a estratégia (<em>manter existentes</em>, <em>refazer do zero</em> ou <em>refazer diferente</em>).</li>
+              <li><strong>Limpar:</strong> use <strong>Limpar Turma / Limpar Todas</strong> sempre que precisar reiniciar uma grade (o sistema pede confirmação antes de apagar).</li>
+            </ul>
+          </div>
+
+          <!-- Bloco 7 -->
+          <div class="bg-white dark:bg-slate-800 border-2 border-[#0078d7] p-5 space-y-2.5">
+            <h3 class="text-sm font-bold text-[#0078d7] dark:text-[#4aa3ff] flex items-center gap-2">
+              <i data-lucide="shield-check" class="w-4 h-4"></i> 7. Regras EBTT e Auditoria
+            </h3>
+            <ul class="text-xs text-slate-700 dark:text-slate-300 space-y-1.5 list-disc pl-4">
+              <li>Na aba <em>Regras EBTT</em>, configure os parâmetros institucionais: máximo/mínimo de horas semanais, máximo por dia, duração da aula (50 min padrão), base de cálculo e verificação de interstício de 11h.</li>
+              <li>Clique em <strong>Salvar Parâmetros EBTT</strong> para aplicar e gravar no Firebase.</li>
+              <li>A tabela <em>Auditoria Individual por Docente</em> sinaliza automaticamente em <strong>Regular</strong> ou <strong>Atenção</strong> quem ultrapassar o limite configurado.</li>
+            </ul>
+          </div>
+
+          <!-- Bloco 8 -->
+          <div class="bg-white dark:bg-slate-800 border-2 border-[#008a00] p-5 space-y-2.5">
+            <h3 class="text-sm font-bold text-[#008a00] dark:text-green-400 flex items-center gap-2">
+              <i data-lucide="database" class="w-4 h-4"></i> 8. Firebase, Backup e Exportações
+            </h3>
+            <ul class="text-xs text-slate-700 dark:text-slate-300 space-y-1.5 list-disc pl-4">
+              <li><strong>Salvamento na nuvem:</strong> toda alteração feita pelo admin é gravada diretamente no <strong>Firebase Firestore</strong> (sem dados acadêmicos salvos localmente na máquina).</li>
+              <li><strong>Menu Dados:</strong> permite forçar salvamento (<em>Salvar no Firebase</em>), <em>Exportar backup JSON</em>, <em>Importar backup JSON</em> ou <em>Zerar todos os dados</em>.</li>
+              <li><strong>Menu Exportar:</strong> gera relatórios prontos para impressão e envio em <strong>Excel (.XLSX)</strong>, <strong>LibreOffice Calc (.ODS)</strong> e <strong>PDF</strong> no padrão visual do sistema.</li>
+              <li><strong>Tema Claro/Escuro:</strong> use o botão flutuante no canto inferior direito (você pode arrastá-lo para qualquer ponto da tela).</li>
+            </ul>
           </div>
         </div>
       </section>
@@ -1635,10 +1784,10 @@
       if (!remoteState || !remoteState.semesters) return;
       state = remoteState;
       updateLastUpdatedBadge();
-      renderCurrentTab(currentTab);
-      if (isAdmin && currentTab !== 'dashboard') {
+      if (isAdmin) {
         renderDashboard();
       }
+      renderCurrentTab(currentTab);
     };
 
     function showToast(msg, type = 'info') {
@@ -1891,10 +2040,10 @@
     }
 
     let state = createEmptyState();
-    let currentTab = 'horarios';
+    let isAdmin = sessionStorage.getItem('sigad_is_admin') === 'true';
+    let currentTab = isAdmin ? 'dashboard' : 'horarios';
     let scheduleViewMode = 'turma';
     let editingCell = null;
-    let isAdmin = sessionStorage.getItem('sigad_is_admin') === 'true';
 
     // =========================================================================
     // CONTROLE DE ACESSO (ADMIN vs VISUALIZAÇÃO PÚBLICA)
@@ -1939,7 +2088,7 @@
       if (!isAdmin && currentTab !== 'horarios') {
         switchTab('horarios');
       } else {
-        renderCurrentTab(currentTab);
+        switchTab(currentTab);
       }
       if (window.lucide) lucide.createIcons();
     }
@@ -2052,6 +2201,7 @@
       else if (tabId === 'horarios') renderGrade();
       else if (tabId === 'salas') renderSalas();
       else if (tabId === 'ebtt') renderEbtt();
+      else if (tabId === 'manual' && window.lucide) lucide.createIcons();
     }
 
     function openNewSemesterModal() {
